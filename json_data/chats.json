@@ -1,0 +1,4052 @@
+{
+  "chats": [
+    {
+      "id": "1",
+      "name": "Sarah - Best Friend",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+      "lastMessage": "Bro, you won't believe what happened today",
+      "time": "10:42 AM",
+      "unread": 2,
+      "online": true
+    },
+    {
+      "id": "2",
+      "name": "Mr. Rajesh - Manager",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "lastMessage": "Please share the report by 11 AM",
+      "time": "10:15 AM",
+      "unread": 0,
+      "online": true
+    },
+    {
+      "id": "3",
+      "name": "Family Group",
+      "avatar": "https://randomuser.me/api/portraits/men/52.jpg",
+      "lastMessage": "Mom: Dinner at home on Sunday?",
+      "time": "9:58 AM",
+      "unread": 5,
+      "online": false
+    },
+    {
+      "id": "4",
+      "name": "Amit - Office",
+      "avatar": "https://randomuser.me/api/portraits/men/75.jpg",
+      "lastMessage": "Meeting moved to 11 AM, don't be late",
+      "time": "9:20 AM",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "5",
+      "name": "Meta AI",
+      "avatar": "/icons/meta-ai.png",
+      "lastMessage": "Ask me anything",
+      "time": "Yesterday",
+      "unread": 0,
+      "online": true
+    },
+    {
+      "id": "6",
+      "name": "React Developers",
+      "avatar": "https://randomuser.me/api/portraits/men/11.jpg",
+      "lastMessage": "Rahul: Use useState for this",
+      "time": "Yesterday",
+      "unread": 12,
+      "online": false
+    },
+    {
+      "id": "7",
+      "name": "Uncle Mohan",
+      "avatar": "https://randomuser.me/api/portraits/men/85.jpg",
+      "lastMessage": "Happy Birthday! God bless you",
+      "time": "Yesterday",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "8",
+      "name": "Divya Patel",
+      "avatar": "https://randomuser.me/api/portraits/women/12.jpg",
+      "lastMessage": "So when are we meeting?",
+      "time": "29/11/2026",
+      "unread": 0,
+      "online": true
+    },
+    {
+      "id": "9",
+      "name": "Airtel Support",
+      "avatar": "https://randomuser.me/api/portraits/men/22.jpg",
+      "lastMessage": "Your recharge was successful",
+      "time": "28/11/2026",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "10",
+      "name": "Vikram - Gym Buddy",
+      "avatar": "https://randomuser.me/api/portraits/men/41.jpg",
+      "lastMessage": "Gym tomorrow at 6 AM, okay?",
+      "time": "27/11/2026",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "11",
+      "name": "Mrs. Anitha - Teacher",
+      "avatar": "https://randomuser.me/api/portraits/women/26.jpg",
+      "lastMessage": "I have shared the notes, please go through them",
+      "time": "25/11/2026",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "12",
+      "name": "Besties",
+      "avatar": "https://randomuser.me/api/portraits/women/33.jpg",
+      "lastMessage": "Nithya: Shall we plan a trip?",
+      "time": "24/11/2026",
+      "unread": 3,
+      "online": false
+    },
+    {
+      "id": "13",
+      "name": "HR - Tech Solutions",
+      "avatar": "https://randomuser.me/api/portraits/women/50.jpg",
+      "lastMessage": "Your interview is scheduled for Monday at 10 AM",
+      "time": "24/11/2026",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "14",
+      "name": "Rohan - College",
+      "avatar": "https://randomuser.me/api/portraits/men/15.jpg",
+      "lastMessage": "Dude, did you finish the assignment?",
+      "time": "23/11/2026",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "15",
+      "name": "Sneha",
+      "avatar": "https://randomuser.me/api/portraits/women/17.jpg",
+      "lastMessage": "Hahaha that was so funny 😂",
+      "time": "22/11/2026",
+      "unread": 0,
+      "online": true
+    },
+    {
+      "id": "16",
+      "name": "Delivery - Amazon",
+      "avatar": "https://randomuser.me/api/portraits/men/64.jpg",
+      "lastMessage": "Your package will arrive today",
+      "time": "21/11/2026",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "17",
+      "name": "Karthik - Project Team",
+      "avatar": "https://randomuser.me/api/portraits/men/29.jpg",
+      "lastMessage": "Can you review my PR when free?",
+      "time": "20/11/2026",
+      "unread": 1,
+      "online": false
+    },
+    {
+      "id": "18",
+      "name": "Mom",
+      "avatar": "https://randomuser.me/api/portraits/women/55.jpg",
+      "lastMessage": "Did you eat? Call me when free",
+      "time": "19/11/2026",
+      "unread": 0,
+      "online": false
+    },
+    {
+      "id": "19",
+      "name": "Arjun - Gaming Squad",
+      "avatar": "https://randomuser.me/api/portraits/men/36.jpg",
+      "lastMessage": "Yo, online tonight for 【entity-Valorant¦canonical_name=Valorant】?",
+      "time": "18/11/2026",
+      "unread": 4,
+      "online": true
+    },
+    {
+      "id": "20",
+      "name": "Dr. Meera - Clinic",
+      "avatar": "https://randomuser.me/api/portraits/women/79.jpg",
+      "lastMessage": "Your appointment is confirmed for Friday",
+      "time": "17/11/2026",
+      "unread": 0,
+      "online": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "1",
+      "name": "Sarah - Best Friend",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+      "callType": "video",
+      "callStatus": "Outgoing",
+      "callInfo": "Outgoing video call at 10:32 am",
+      "duration": "12 minutes 45 seconds",
+      "date": "Today"
+    },
+    {
+      "id": "2",
+      "name": "Mr. Rajesh - Manager",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "callType": "voice",
+      "callStatus": "Incoming",
+      "callInfo": "Incoming voice call at 10:15 am",
+      "duration": "5 minutes 20 seconds",
+      "date": "Today"
+    },
+    {
+      "id": "3",
+      "name": "Family Group",
+      "avatar": "https://randomuser.me/api/portraits/men/52.jpg",
+      "callType": "voice",
+      "callStatus": "Missed",
+      "callInfo": "Missed voice call at 9:58 am",
+      "duration": "0 seconds",
+      "date": "Today"
+    },
+    {
+      "id": "4",
+      "name": "Amit - Office",
+      "avatar": "https://randomuser.me/api/portraits/men/75.jpg",
+      "callType": "video",
+      "callStatus": "Outgoing",
+      "callInfo": "Outgoing video call at 9:20 am",
+      "duration": "3 minutes 10 seconds",
+      "date": "Today"
+    },
+    {
+      "id": "5",
+      "name": "Priya Sharma",
+      "avatar": "https://randomuser.me/api/portraits/women/68.jpg",
+      "callType": "video",
+      "callStatus": "Incoming",
+      "callInfo": "Incoming video call at 11:50 pm",
+      "duration": "22 minutes 10 seconds",
+      "date": "Yesterday"
+    },
+    {
+      "id": "6",
+      "name": "React Developers",
+      "avatar": "https://randomuser.me/api/portraits/men/11.jpg",
+      "callType": "voice",
+      "callStatus": "Missed",
+      "callInfo": "Missed voice call at 8:15 pm",
+      "duration": "0 seconds",
+      "date": "Yesterday"
+    },
+    {
+      "id": "7",
+      "name": "Uncle Mohan",
+      "avatar": "https://randomuser.me/api/portraits/men/85.jpg",
+      "callType": "voice",
+      "callStatus": "Missed",
+      "callInfo": "Outgoing voice call at 7:20 pm",
+      "duration": "8 minutes 45 seconds",
+      "date": "Yesterday"
+    },
+    {
+      "id": "8",
+      "name": "Divya Patel",
+      "avatar": "https://randomuser.me/api/portraits/women/12.jpg",
+      "callType": "video",
+      "callStatus": "Incoming",
+      "callInfo": "Incoming video call at 6:05 pm",
+      "duration": "6 minutes 30 seconds",
+      "date": "Saturday"
+    },
+    {
+      "id": "9",
+      "name": "Airtel Support",
+      "avatar": "https://randomuser.me/api/portraits/men/22.jpg",
+      "callType": "voice",
+      "callStatus": "Outgoing",
+      "callInfo": "Outgoing voice call at 2:30 pm",
+      "duration": "1 minute 15 seconds",
+      "date": "28/11/2026"
+    },
+    {
+      "id": "10",
+      "name": "Vikram - Gym Buddy",
+      "avatar": "https://randomuser.me/api/portraits/men/41.jpg",
+      "callType": "voice",
+      "callStatus": "Missed",
+      "callInfo": "Missed voice call at 6:00 am",
+      "duration": "0 seconds",
+      "date": "27/11/2026"
+    },
+    {
+      "id": "11",
+      "name": "Mrs. Anitha - Teacher",
+      "avatar": "https://randomuser.me/api/portraits/women/26.jpg",
+      "callType": "video",
+      "callStatus": "Incoming",
+      "callInfo": "Incoming video call at 10:05 am",
+      "duration": "14 minutes 20 seconds",
+      "date": "25/11/2026"
+    },
+    {
+      "id": "12",
+      "name": "Besties",
+      "avatar": "https://randomuser.me/api/portraits/women/33.jpg",
+      "callType": "video",
+      "callStatus": "Outgoing",
+      "callInfo": "Outgoing video call at 8:30 pm",
+      "duration": "18 minutes 32 seconds",
+      "date": "24/11/2026"
+    },
+    {
+      "id": "13",
+      "name": "HR - Tech Solutions",
+      "avatar": "https://randomuser.me/api/portraits/women/50.jpg",
+      "callType": "voice",
+      "callStatus": "Incoming",
+      "callInfo": "Incoming voice call at 10:00 am",
+      "duration": "3 minutes 50 seconds",
+      "date": "Monday"
+    },
+    {
+      "id": "14",
+      "name": "Rohan - College",
+      "avatar": "https://randomuser.me/api/portraits/men/15.jpg",
+      "callType": "voice",
+      "callStatus": "Missed",
+      "callInfo": "Missed voice call at 11:20 pm",
+      "duration": "0 seconds",
+      "date": "23/11/2026"
+    },
+    {
+      "id": "15",
+      "name": "Sneha",
+      "avatar": "https://randomuser.me/api/portraits/women/17.jpg",
+      "callType": "video",
+      "callStatus": "Incoming",
+      "callInfo": "Incoming video call at 9:45 pm",
+      "duration": "25 minutes 11 seconds",
+      "date": "22/11/2026"
+    },
+    {
+      "id": "16",
+      "name": "Delivery - Amazon",
+      "avatar": "https://randomuser.me/api/portraits/men/64.jpg",
+      "callType": "voice",
+      "callStatus": "Outgoing",
+      "callInfo": "Outgoing voice call at 1:10 pm",
+      "duration": "55 seconds",
+      "date": "21/11/2026"
+    },
+    {
+      "id": "17",
+      "name": "Karthik - Project Team",
+      "avatar": "https://randomuser.me/api/portraits/men/29.jpg",
+      "callType": "video",
+      "callStatus": "Missed",
+      "callInfo": "Missed video call at 3:30 pm",
+      "duration": "0 seconds",
+      "date": "20/11/2026"
+    },
+    {
+      "id": "18",
+      "name": "Mom",
+      "avatar": "https://randomuser.me/api/portraits/women/55.jpg",
+      "callType": "voice",
+      "callStatus": "Incoming",
+      "callInfo": "Incoming voice call at 7:15 pm",
+      "duration": "10 minutes 5 seconds",
+      "date": "19/11/2026"
+    },
+    {
+      "id": "19",
+      "name": "Arjun - Gaming Squad",
+      "avatar": "https://randomuser.me/api/portraits/men/36.jpg",
+      "callType": "voice",
+      "callStatus": "Outgoing",
+      "callInfo": "Outgoing voice call at 10:30 pm",
+      "duration": "45 minutes",
+      "date": "Tuesday"
+    },
+    {
+      "id": "20",
+      "name": "Dr. Meera - Clinic",
+      "avatar": "https://randomuser.me/api/portraits/women/79.jpg",
+      "callType": "video",
+      "callStatus": "Incoming",
+      "callInfo": "Incoming video call at 11:00 am",
+      "duration": "7 minutes 20 seconds",
+      "date": "17/11/2026"
+    }
+  ],
+  "status": [
+    {
+      "id": "1",
+      "name": "Sarah - Best Friend",
+      "avatar": "",
+      "statusText": "Best day ever! ✨",
+      "statusImage": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&auto=format&fit=crop&q=80",
+      "song": "Pretty Little Baby - Connie Francis",
+      "time": "10 min ago",
+      "date": "Today",
+      "isMuted": false,
+      "isHidden": false,
+      "statusType": "image"
+    },
+    {
+      "id": "2",
+      "name": "Mr. Rajesh - Manager",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "statusText": "Team lunch today!",
+      "statusImage": "/status-images/teamout.jpeg",
+      "song": "Love Title Track - Anirudh Ravichander",
+      "time": "25 min ago",
+      "date": "Today",
+      "isViewed": true,
+      "isMuted": false,
+      "isHidden": false,
+      "statusType": "image"
+    },
+    {
+      "id": "3",
+      "name": "Karthik",
+      "avatar": "/k_dp.jpg",
+      "statusText": "Good morning! Have a blessed day 🙏",
+      "statusImage": "/status-images/ak.jpg",
+      "song": "Gladiator(AK) Theme - Anirudh Ravichandar",
+      "time": "5 hours ago",
+      "date": "Today",
+      "isViewed": false,
+      "isMuted": false,
+      "isHidden": false,
+      "statusType": "text"
+    },
+    {
+      "id": "4",
+      "name": "Airtel Support",
+      "avatar": "https://randomuser.me/api/portraits/men/22.jpg",
+      "statusText": "New offer: 2GB extra data!",
+      "statusImage": "/status-images/airtel.jpeg",
+      "song": "",
+      "time": "8 hours ago",
+      "date": "Yesterday",
+      "isViewed": false,
+      "isMuted": true,
+      "isHidden": false,
+      "statusType": "text"
+    },
+    {
+      "id": "5",
+      "name": "Vikram - Gym Buddy",
+      "avatar": "https://randomuser.me/api/portraits/men/41.jpg",
+      "statusText": "Leg day done! 💪",
+      "statusImage": "/status-images/gym.jpg",
+      "song": "Hukum - Anirudh Ravichander",
+      "time": "10 hours ago",
+      "date": "Yesterday",
+      "isViewed": true,
+      "isMuted": false,
+      "isHidden": false,
+      "statusType": "image"
+    },
+    {
+      "id": "6",
+      "name": "Mrs. Anitha - Teacher",
+      "avatar": "https://randomuser.me/api/portraits/women/26.jpg",
+      "statusText": "Notes uploaded for tomorrow's class 📚",
+      "statusImage": "/status-images/couple.jpeg",
+      "song": "Kannalane - A.R. Rahman",
+      "time": "12 hours ago",
+      "date": "Yesterday",
+      "isViewed": false,
+      "isMuted": false,
+      "isHidden": false,
+      "statusType": "text"
+    },
+    {
+      "id": "7",
+      "name": "Dr. Meera - Clinic",
+      "avatar": "https://randomuser.me/api/portraits/women/79.jpg",
+      "statusText": "Stay hydrated, stay healthy 💧",
+      "statusImage": "/status-images/doctor.jpg",
+      "song": "",
+      "time": "2 days ago",
+      "date": "26/11/2026",
+      "isViewed": true,
+      "isMuted": false,
+      "isHidden": false,
+      "statusType": "text"
+    },
+    {
+      "id": "8",
+      "name": "Adhithi",
+      "avatar": "https://randomuser.me/api/portraits/women/85.jpg",
+      "statusText": "You are my high! 🙏",
+      "statusImage": "/status-images/adhithi.jpeg",
+      "song": "Manmadhane Nee - Yuvan Shankar Raja",
+      "time": "5 hours ago",
+      "date": "Today",
+      "isMuted": false,
+      "isHidden": true,
+      "statusType": "text"
+    },
+    {
+      "id": "9",
+      "name": "My status",
+      "avatar": "/karthik.png",
+      "statusText": "Money money money! 🙏",
+      "statusImage": "/status-images/mystatus.jpg",
+      "song": "Mankatha Theme - Yuvan Shankar Raja",
+      "time": "5 hours ago",
+      "date": "Today",
+      "statusType": "text"
+    }
+  ],
+  "channels": [
+    {
+      "id": "1",
+      "name": "CAREER PULSE",
+      "avatar": "https://ui-avatars.com/api/?name=CAREER+PULSE&background=0D1B2A&color=FFD700&bold=true",
+      "lastMessage": "🚀🔥 REVATURE MASS HIRING 2026 - TEST MA...",
+      "time": "1:12 pm",
+      "date": "Today",
+      "unread": 0,
+      "followers": "1.2M followers",
+      "followersCount": 1200000,
+      "messages": [
+        {
+          "id": 101,
+          "title": "Good Morning Everyone ☀️ - 5+ Jobs Today",
+          "text": "Good Morning Everyone ☀️\n\nHope you all are doing well. Today we have 5+ high quality jobs lined up for you - Including Deloitte, Revature, TCS, Zoho and WFH Jobs.\n\nWe post only verified jobs. No spam, No fake links. All jobs are 100% free to apply. Please don't pay money to anyone who asks for registration fees in the name of jobs.\n\nTurn ON Channel Notifications 🔔 by clicking the bell icon on top, so you don't miss any update. Also share this channel to your 3 friends who are actively looking for jobs.\n\nLet's start the day with a positive mindset. All the best!",
+          "time": "8:00 am",
+          "date": "Today",
+          "forwards": 12
+        },
+        {
+          "id": 102,
+          "title": "🚨 DELOITTE OFF CAMPUS DRIVE 2026 - FRESHERS CAN APPLY!",
+          "text": "🚨 DELOITTE OFF CAMPUS DRIVE 2026 - FRESHERS CAN APPLY!\n\n💼 Company: Deloitte\n👨‍💼 Roles: Analyst - GPS & Other Roles, Associate Analyst, Risk & Financial Advisory\n🎓 Qualification: Bachelor's Degree / Master's Degree - Any Stream (B.E/B.Tech/B.Com/BBA/BCA/MBA/MCA)\n📅 Eligible Batches: 2023, 2024, 2025, 2026\n💼 Experience: 0-2 Years (Freshers Eligible)\n💰 Salary: ₹4-5.5 LPA (Expected - Based on Glassdoor & Previous Drives)\n📍 Location: Hyderabad, Bangalore, Chennai, Pune, Mumbai, Gurugram\n📝 Selection Process: Online Assessment (Aptitude + Technical) -> Group Discussion -> Technical Interview -> HR Interview\n\n✅ Skills Required: Good Communication, Basic Excel Knowledge, Analytical Thinking, Willing to Learn\n✅ Benefits: Health Insurance, Meal Vouchers, Learning & Development, Hybrid Work Mode\n\n📣 Note: Deloitte is sending test mails within 24-48 hours after applying. So apply ASAP and keep checking your email including spam folder.\n\n🔗 Apply Here Directly:\nhttps://jobsforcommerce.com/deloitte-off-campus-drive-2026-3/\n\n📌 Resume Tip: Keep your resume 1 page, add 2 projects and mention tools like Excel, SQL if you know.\n\n📲 Share this opportunity with your friends who are looking for jobs! ❤️",
+          "time": "10:15 am",
+          "date": "Today",
+          "forwards": 129
+        },
+        {
+          "id": 103,
+          "title": "⚠️ Important - Don't Pay Money For Jobs",
+          "text": "⚠️ Important Alert For All Followers\n\nWe are getting complaints that some people are contacting you in the name of CAREER PULSE and asking for ₹500 / ₹1000 for registration, training fees, or for giving offer letters.\n\nPlease Note: CAREER PULSE NEVER asks for money. All jobs shared on this channel are 100% FREE and directly from official company career pages. We never provide jobs via DM. We never guarantee jobs.\n\nIf anyone asks you for money, it's 100% SCAM. Please block them immediately and report to us.\n\nStay Safe, Stay Aware. Always apply only through official links we share. If you have any doubt, ask in our discussion group or comment section.\n\nWe care about your career and your safety.",
+          "time": "11:00 am",
+          "date": "Today",
+          "forwards": 89
+        },
+        {
+          "id": 104,
+          "title": "🚀🔥 REVATURE MASS HIRING 2026 - TEST MAILS BEING SENT!",
+          "text": "🚀🔥 REVATURE MASS HIRING 2026 - TEST MAILS BEING SENT!\n\nThis is a MASS HIRING drive - They are hiring in bulk for Trainer roles. Good opportunity for those who want to get into teaching + IT domain.\n\n💼 Company: Revature\n💼 Role: Junior Trainer / Entry Level Trainer / Technical Trainer\n🎓 Qualification: B.E / B.Tech / M.E / M.Tech / MCA / M.Sc / BCA / B.Sc (CS/IT Background Preferred)\n🎯 Eligible Batches: 2025, 2026, 2027 (Final Year Students Also Can Apply)\n💰 Salary: ₹3-₹5 LPA (Expected) + Accommodation Support For First Month\n📍 Location: Chennai, Tamil Nadu (Initially Work From Office, Training Provided)\n⏰ Bond: No Bond Mentioned As Of Now, But Check Offer Letter Carefully\n🌐 Apply Mode: Online - 10 mins Application\n\n📩 Test Mails: Sending - Many students got mail yesterday night. Check your inbox. If you haven't applied, apply fast before portal closes.\n\n📚 Syllabus for Test: Basic Aptitude, Communication, Pseudo Code, Java/C++/Python Basics\n\n📌 Apply Now Before Link Expires 👇\nhttps://jobsforcommerce.com/revature-hiring-2026/\n\nPro Tip: Prepare 2 minute self-introduction video, they ask in second round.",
+          "time": "12:27 pm",
+          "date": "Today",
+          "forwards": 98
+        },
+        {
+          "id": 105,
+          "title": "Poll: Which Job Do You Want Next?",
+          "text": "Poll: Which Job Do You Want Next? Vote Now 👇\n\nWe are planning tomorrow's job postings based on your voting. So please vote honestly.\n\n1. IT Jobs - Software Developer, Frontend, Backend, Full Stack\n2. Non-IT Jobs - Sales, Marketing, Operations, HR\n3. WFH Jobs - Remote Jobs, Part-Time, Freelancing\n4. Govt Jobs - SSC, Bank, TNPSC, Railway, UPSC\n\nHow to Vote?\nJust reply with the number 1 / 2 / 3 / 4 in our discussion group or comment under this post. The highest voted category will be posted tomorrow morning at 8 AM with 10+ openings.\n\nAlso, if you have any specific company request, mention that also. We will try to find openings for that company.\n\nThank you for supporting CAREER PULSE - 1.2M Family ❤️",
+          "time": "1:12 pm",
+          "date": "Today",
+          "forwards": 34
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "YTSMART KNOWLEDGE",
+      "avatar": "https://ui-avatars.com/api/?name=YT+SMART&background=000000&color=FFFFFF&bold=true",
+      "lastMessage": "HotelKey New Hiring For CloudOps Engineer ...",
+      "time": "Yesterday",
+      "date": "Yesterday",
+      "unread": 17,
+      "followers": "856K followers",
+      "followersCount": 856000,
+      "messages": [
+        {
+          "id": 201,
+          "title": "New Video in 30 mins 🔥 - How I Cracked 3 Offers",
+          "text": "New Video in 30 mins 🔥\nTopic: How I Cracked 3 Offers in Final Year - TCS, Infosys, Cognizant\n\nIn this video I will explain exactly what I did from 2nd year onwards. How I prepared aptitude for 1 hour daily, how I made 2 good projects, and how I improved my communication skills.\n\nMany students think only CGPA matters, but trust me, companies see your projects and your problem-solving skills. I will also share my resume which got shortlisted in all 3 companies.\n\nVideo will be live at 9:30 AM. Set reminder. Don't miss this because this video can change your final year preparation strategy.\n\nLink will be shared 5 mins before premiere.",
+          "time": "8:00 am",
+          "date": "Yesterday",
+          "forwards": 260
+        },
+        {
+          "id": 202,
+          "title": "🏨 HotelKey New Hiring For CloudOps Engineer - Remote",
+          "text": "🏨 HotelKey New Hiring For CloudOps Engineer - Remote Opportunity!\n\n💼 Company: HotelKey - A US-based Hotel Management Software Company\n👨‍💼 Role: CloudOps Engineer / DevOps Intern to Full Time\n🎓 Qualification: B.E / B.Tech / MCA / M.Sc - CS, IT, ECE Branches Eligible\n💼 Experience: 0-1 Year (Freshers with AWS Knowledge Can Apply)\n💰 Salary: ₹5-7 LPA for Full Time + Internship Stipend ₹20k/month\n📍 Location: Remote - Work From Home (US Shift - Evening Shift)\n📝 Skills: AWS, EC2, S3, Linux, Docker Basics, Networking Basics\n\n📝 Selection Process: Online Assessment (AWS Basics + Linux) -> Technical Interview -> HR Interview\n\n✅ Benefits: Remote Work, US Client Exposure, Health Insurance, Learning Budget of $500/year\n\n🔗 Apply Here Directly Before Portal Closes:\nhttps://jobsforcommerce.com/hotelkey-cloudops/\n\nPro Tip: If you have done AWS Cloud Practitioner certification, mention it in resume top section. Chances increase by 70%.",
+          "time": "10:00 am",
+          "date": "Yesterday",
+          "forwards": 202
+        },
+        {
+          "id": 203,
+          "title": "YouTube Video: HotelKey Interview Questions Asked",
+          "text": "https://youtu.be/ytsmart-interview-tips\n\nThis is the exact interview questions asked in HotelKey for CloudOps role last year. I have explained with answers in Tamil + English mix so everyone can understand.\n\nVideo includes: 15 AWS Interview Questions, 10 Linux Commands asked, and HR questions like Tell me about yourself.\n\nIf you are applying for this role, watch this video first before attending interview. This will give you clear idea about what to prepare.\n\nShare to your friends who are interested in Cloud/DevOps roles.",
+          "time": "12:30 pm",
+          "date": "Yesterday",
+          "forwards": 279
+        },
+        {
+          "id": 204,
+          "title": "📚 FREE Notes + Interview Questions PDF - DBMS + OS + CN",
+          "text": "📚 FREE Notes + Interview Questions PDF - Most Asked in Interviews!\n\nAfter getting many DMs asking for notes, I have compiled complete notes for DBMS, OS, and Computer Networks in one PDF. This PDF contains only interview-oriented questions - No extra theory.\n\nContent Inside:\n1. DBMS - 50 Questions (Normalization, SQL Queries, Transactions, Indexing)\n2. OS - 40 Questions (Process vs Thread, Deadlock, Paging, Scheduling)\n3. CN - 40 Questions (OSI Model, TCP vs UDP, HTTP, DNS)\n\nEach question has answer in simple language + diagram where needed. This PDF is enough for TCS, Infosys, Wipro technical interviews.\n\nDownload PDF Free Here 👇\nhttps://ytsmart.in/notes\n\nPlease share this PDF to at least 3 friends who have interviews next week. It will help them a lot. And comment if you need PDF for OOPs also.",
+          "time": "4:00 pm",
+          "date": "Yesterday",
+          "forwards": 139
+        },
+        {
+          "id": 205,
+          "title": "Tomorrow LIVE at 7 PM - Resume Roast 🔥",
+          "text": "Tomorrow LIVE at 7 PM - Resume Roast Show 🔥 - Live on YouTube!\n\nI will be roasting (reviewing) your resumes LIVE. I will pick 5 best resumes sent to my email and give brutally honest feedback. I will tell what mistakes you are making, why your resume is getting rejected, and how to fix it in 10 minutes.\n\nCommon mistakes I see: No projects, Long objective, No skills section, Using fancy templates which ATS can't read.\n\nSend your resume in PDF format to ytsmart@gmail.com with subject 'Resume Roast - Your Name'. Deadline today 10 PM.\n\nBest 5 resumes will be reviewed LIVE and they will also get 1:1 mock interview call with me for free. Don't miss!",
+          "time": "7:30 pm",
+          "date": "Yesterday",
+          "forwards": 290
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Tech & Events Update",
+      "avatar": "https://ui-avatars.com/api/?name=TECH+EVENTS&background=1E3A8A&color=FFFFFF&bold=true",
+      "lastMessage": "⚠️ Hackathon https://lnkd.in/p/dwfmxpUD",
+      "time": "Yesterday",
+      "date": "Yesterday",
+      "unread": 20,
+      "followers": "245K followers",
+      "followersCount": 245000,
+      "messages": [
+        {
+          "id": 301,
+          "title": "⚠️ Hackathon Alert - Build With AI - ₹1L Prize",
+          "text": "⚠️ Hackathon Alert - Build With AI Hackathon - Prize Pool ₹1,00,000!\n\nWe are excited to announce the biggest hackathon for students and early professionals. This is your chance to build AI products and win cash prize + internship.\n\n🏆 Event: Build With AI Hackathon - Organized by Tech & Events Community + Google for Developers\n📅 Date: 14-15 Dec 2026 - 24 Hours Hackathon\n📍 Mode: Online + Offline (Final Presentation in Bangalore - Travel Support for Top 10 Teams)\n👥 Team Size: 2-4 Members (Solo also allowed)\n💰 Prize Pool: ₹1,00,000 Cash + Internship Offers + Swags + Google Cloud Credits Worth $500\n\n✅ Themes: AI for Education, AI for Healthcare, AI for Agriculture, Open Innovation\n✅ No Registration Fees. Open for all branches, all years.\n\nRegister Before 10 Dec - Limited Slots:\nhttps://lnkd.in/p/dwfmxpUD\n\nJoin our WhatsApp group for team formation if you are looking for team members.",
+          "time": "8:00 am",
+          "date": "Yesterday",
+          "forwards": 98
+        },
+        {
+          "id": 302,
+          "title": "🏆 Build With AI Hackathon - Complete Details & Roadmap",
+          "text": "🏆 Build With AI Hackathon - Complete Details & Roadmap For Winning\n\nMany of you asked about how to prepare for this hackathon, so here is complete roadmap.\n\nDay 1 - Idea Submission: Submit your idea in 300 words + Tech Stack you will use\nDay 2-13 - Build Phase: Build your MVP, we will have mentorship calls every 2 days\nDay 14-15 - Final Demo: 5 min pitch + 5 min Q&A\n\nWhat Judges Will See: Innovation (30%), Technical Implementation (30%), Impact (20%), Presentation (20%)\n\nTech Stack Suggestion: Use Gemini API / OpenAI API / Firebase / Next.js / Python. Try to build something useful for real users, not just todo app.\n\nPrevious Year Winners: Built AI Interviewer for rural students, AI Crop Disease Detector, AI Notes Summarizer for blind students.\n\nWe will also conduct a FREE workshop on 'How to win hackathons' tomorrow at 7 PM. Link will be shared in this channel.",
+          "time": "10:00 am",
+          "date": "Yesterday",
+          "forwards": 151
+        },
+        {
+          "id": 303,
+          "title": "🎤 Free Webinar: How to Crack Product Based Companies",
+          "text": "🎤 Free Webinar: How to Crack Product Based Companies - From Tier 3 College to Google\n\nSpeaker: Ex-Google Engineer - Karthik (CSE 2022 Batch, Tier 3 College)\nTime: Tomorrow 7 PM - 8:30 PM\nPlatform: Google Meet + YouTube Live\n\nAgenda:\n1. How he started DSA from scratch in 3rd year\n2. How he built projects that actually got shortlisted in Google\n3. Resume strategy that worked for MAANG companies\n4. How to get referrals via LinkedIn - Exact message template\n5. Q&A - Ask anything\n\nThis webinar is completely free. No charges. We are doing this to help students from Tier 3 colleges who think Google is only for IITians. It's not. It's for those who are consistent.\n\nJoining link will be shared tomorrow at 6:45 PM in this channel. Turn on notifications.",
+          "time": "12:30 pm",
+          "date": "Yesterday",
+          "forwards": 297
+        },
+        {
+          "id": 304,
+          "title": "📸 Photos from Last Meetup are out! - Chennai Tech Meetup",
+          "text": "📸 Photos from Last Meetup are out! - Chennai Tech Meetup - 300+ Attended!\n\nThank you to all 300+ members who came to our Chennai Tech Meetup last Sunday at IITM Research Park. It was amazing to meet all of you in person. We had resume reviews, mock interviews, networking, and startup pitches.\n\nAll HD photos have been uploaded to our Instagram page @techeventsupdate. Go check and tag yourself and your friends. Also, we have posted a 1 min recap reel - watch it and share.\n\nNext meetup: Hyderabad on 22 Dec. Venue: IIIT Hyderabad. Registrations will open tomorrow at 12 PM. Slots limited to 200 only.\n\nIf you missed this meetup, don't worry. We do meetups every month in different cities. Follow our Instagram for updates.",
+          "time": "4:00 pm",
+          "date": "Yesterday",
+          "forwards": 220
+        },
+        {
+          "id": 305,
+          "title": "Next Event: Flutter Workshop - Chennai - FREE + Certificates",
+          "text": "Next Event: Flutter Workshop - Chennai - FREE + Certificates + Snacks!\n\nAfter success of last React workshop, we are conducting Flutter Workshop for beginners. No prior Flutter knowledge needed.\n\n📅 Date: Sunday, 15 Dec\n⏰ Time: 10 AM - 1 PM\n📍 Venue: WorkEZ, Guindy, Chennai\n👨‍🏫 Speaker: Flutter Developer from Swiggy - 3+ Years Experience\n🎓 What You Learn: Build Your First Flutter App - Weather App with API\n🎁 Benefits: Certificate, Snacks, Networking, Internship Opportunity for Best App\n\nFees: Absolutely FREE. But registration is mandatory because we have limited seats - 80 only.\n\nComment \"FLUTTER\" in comments and we will DM you registration link. Or check link in bio of our Instagram page.",
+          "time": "7:30 pm",
+          "date": "Yesterday",
+          "forwards": 52
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Internships",
+      "avatar": "https://ui-avatars.com/api/?name=Internships&background=FFFFFF&color=FF6B00&bold=true",
+      "lastMessage": "Mahindra Logistics Recruitment Drive for B.C...",
+      "time": "Friday",
+      "date": "Friday",
+      "unread": 13,
+      "followers": "512K followers",
+      "followersCount": 512000,
+      "messages": [
+        {
+          "id": 401,
+          "title": "🚚 Mahindra Logistics Recruitment Drive - Operations Intern",
+          "text": "🚚 Mahindra Logistics Recruitment Drive - Operations Internship + PPO!\n\n💼 Company: Mahindra Logistics Ltd - Part of Mahindra Group\n💼 Role: Operations Intern / Management Trainee Intern\n🎓 Qualification: B.Com / BBA / BBM / MBA / Any Degree with interest in Operations\n📅 Batch: 2024, 2025, 2026\n💰 Stipend: ₹15,000/month + Travel Allowance + Certificate\n📍 Location: Chennai, Pune, Mumbai - Based on Preference\n⏰ Duration: 3 Months - January to March 2026\n🎯 PPO: High Performers Will Get Full Time Offer - ₹4 LPA\n\n📝 Work: Warehouse Operations, Inventory Management, Vendor Coordination, Data Analysis\n\n✅ Skills: MS Excel Basics, Good Communication, Willing to travel to warehouse (1-2 times a week)\n\n🔗 Apply Directly Here - Official Link:\nhttps://jobsforcommerce.com/mahindra-logistics/\n\nLast Date: 15 Dec. Apply fast - Mahindra portal closes early when slots filled.",
+          "time": "8:00 am",
+          "date": "Friday",
+          "forwards": 75
+        },
+        {
+          "id": 402,
+          "title": "WFH Internship Alert 🔥 - Web Development",
+          "text": "WFH Internship Alert 🔥 - For All Students\n\nWe found 10+ Work From Home Internships for you - All verified and free to apply.\n\n1. Web Development - ₹10k/month\n2. Content Writing - ₹8k/month\n3. Graphic Design - ₹12k/month\n4. HR Intern - ₹10k/month\n5. Digital Marketing - ₹15k/month\n\nAll are Work From Home, Duration 1-3 Months, Certificate + Stipend Provided.\n\nWe will share one by one today evening. Stay tuned. Turn on notifications so you don't miss.\n\nWhich internship you want first? Reply in comments.",
+          "time": "10:00 am",
+          "date": "Friday",
+          "forwards": 111
+        },
+        {
+          "id": 403,
+          "title": "💻 Web Dev Internship - Work From Home - ₹10k + Certificate",
+          "text": "💻 Web Dev Internship - Work From Home - ₹10k/month + Certificate + PPO!\n\nCompany: StartupXYZ - Bangalore Based Startup (Funded)\nRole: Frontend Developer Intern\nSkills Required: HTML, CSS, JavaScript, React Basics (Even if you know basics, you can apply - Training will be given)\nStipend: ₹10,000/month + Certificate + Letter of Recommendation + PPO for top 2 interns\nDuration: 2 Months (Dec - Jan)\nLocation: Work From Home - Flexible Timing (4 hours/day)\n\nWhat You Will Do: Build landing pages, Fix bugs in existing website, Work with senior developer on new features\n\nPerks: Work from home, Flexible timing, Certificate, Real startup experience, Chance to get full time offer\n\nApply before Sunday - They close form after 200 applications. Official Apply Link in next message.",
+          "time": "12:30 pm",
+          "date": "Friday",
+          "forwards": 205
+        },
+        {
+          "id": 404,
+          "title": "📝 How to Write Cold Mail for Internship? - Template Inside",
+          "text": "📝 How to Write Cold Mail for Internship? - Exact Template That Got Me 5 Internships\n\nMany of you are asking - How to mail HR for internship? Here is exact template that worked for me.\n\nSubject: Internship Request - Frontend Developer - [Your Name] - [Your College]\n\nBody:\nHi [HR Name],\n\nI am [Your Name], 3rd year CSE student at [College]. I have skills in React, JavaScript, and I have built 2 projects (Portfolio + E-commerce). I saw your company is hiring Frontend Interns.\n\nI am very interested in interning at [Company Name]. I can join immediately and work 4 hours/day.\n\nI have attached my resume and GitHub link. Would love to discuss if there is any opportunity.\n\nThank you,\n[Your Name]\n[Phone Number]\n[GitHub Link]\n\nKeep mail short - Less than 100 words. HR doesn't have time to read long mails.\n\nI have also made a PDF with 5 such templates for different roles - Download link in next message 👇",
+          "time": "4:00 pm",
+          "date": "Friday",
+          "forwards": 190
+        },
+        {
+          "id": 405,
+          "title": "Internship Mail Templates PDF - 5 Templates Free",
+          "text": "https://drive.google.com/internship-mail-template-pdf\n\nThis PDF contains 5 proven cold mail templates:\n\n1. Frontend Developer Intern Template\n2. Backend Developer Intern Template\n3. Data Analyst Intern Template\n4. Marketing Intern Template\n5. HR Intern Template\n\nEach template is less than 100 words and has helped 1000+ students get internships. Download and customize with your details.\n\nAlso, inside PDF you will find 20 HR email IDs of startups that are actively hiring interns in December.\n\nDownload now and apply today. Don't wait for perfect moment. Start applying now.",
+          "time": "7:30 pm",
+          "date": "Friday",
+          "forwards": 153
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Pratinik Infotech",
+      "avatar": "https://ui-avatars.com/api/?name=Pratinik&background=7C2D12&color=FFFFFF&bold=true",
+      "lastMessage": "Two Month Internship at Pratinik Infotech (IT/...",
+      "time": "Thursday",
+      "date": "Thursday",
+      "unread": 6,
+      "followers": "18.5K followers",
+      "followersCount": 18500,
+      "messages": [
+        {
+          "id": 501,
+          "title": "Hello Students 👋 - New Batch Starting Monday",
+          "text": "Hello Students 👋\n\nHope you all are doing well. This is Pratinik Sir from Pratinik Infotech, Salem.\n\nWe are starting new batch for Full Stack Development - MERN Stack from Monday. This batch is specially designed for final year students who want to become job-ready in 2 months.\n\nWhat we will cover: HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Git, Deployment, Resume Building, Mock Interviews.\n\nTimings: Morning Batch - 10 AM - 12 PM, Evening Batch - 6 PM - 8 PM\nMode: Online + Offline available - Offline at Salem Office\n\nFees: ₹4999 for 2 months (Original ₹9999) - Offer for first 20 students only\n\nIf interested, reply YES and we will send details. Or call 98765 43210.",
+          "time": "8:00 am",
+          "date": "Thursday",
+          "forwards": 25
+        },
+        {
+          "id": 502,
+          "title": "🎯 Two Month Internship at Pratinik Infotech - Free for Top 20",
+          "text": "🎯 Two Month Internship at Pratinik Infotech (IT / CSE) - Free for Top 20 Students!\n\nWe are offering 2 month internship program for 2nd, 3rd, 4th year students who want real industry experience.\n\n💼 Roles Available: Frontend Developer Intern (React), Backend Developer Intern (Node.js), Full Stack Developer Intern (MERN), Python Developer Intern\n🎓 Eligible: 2nd, 3rd, 4th Year Students - Any College, Any Branch with interest in coding\n⏰ Duration: 2 Months - Dec 15 to Feb 15 - 3 days/week\n📍 Mode: Online / Offline - Offline at Salem Office (Near New Bus Stand)\n💰 Fees: Completely FREE for Top 20 Students Based on Coding Test, For others ₹999 (for certificate & mentorship)\n\nWhat You Get: Certificate + Live Project Experience + GitHub Guidance + Resume Review + Top 5 Get PPO Opportunity\n\nFirst round: Simple coding test (10 questions - Basics of HTML, CSS, JS)\n\n🔗 Apply Here Before 14 Dec:\nhttps://pratinik.in/internship\n\nOnly 50 slots. Apply fast.",
+          "time": "10:00 am",
+          "date": "Thursday",
+          "forwards": 78
+        },
+        {
+          "id": 503,
+          "title": "Yesterday's Class Recording Uploaded ✅ - React Day 5",
+          "text": "Yesterday's Class Recording Uploaded ✅ - React Day 5 - Props & State\n\nHello students, yesterday's class recording has been uploaded to our private YouTube playlist + Google Drive.\n\nTopic Covered: Props drilling, State management with useState, Conditional rendering, List rendering with map, Handling events\n\nHomework: Build a simple counter app + Todo list app using useState. Submit before tomorrow 6 PM via Google Form link shared in WhatsApp group.\n\nIf you have any doubts, post in WhatsApp doubt group. We will clear all doubts today evening 7 PM.\n\nAttendance: Please mark your attendance in attendance sheet - Link in group description.\n\nNext class: Tomorrow 10 AM - useEffect & API Calls",
+          "time": "12:30 pm",
+          "date": "Thursday",
+          "forwards": 285
+        },
+        {
+          "id": 504,
+          "title": "💡 Project Idea: Build a WhatsApp Clone in React - Get PPO",
+          "text": "💡 Project Idea: Build a WhatsApp Clone in React - Best Project Gets Internship Offer + ₹5000 Cash Prize!\n\nThis is your major project for this internship. Build a WhatsApp Clone using React.\n\nFeatures to Include:\n- Chats Page - List of chats with avatar, last message, time, unread count\n- Status Page - Updates, Viewed, Hidden sections with dynamic rendering\n- Channels Page - Channels list with followers, messages\n- Calls Page - Recent calls list\n- Dark Mode + Light Mode\n- Responsive for mobile & desktop\n- Use json-server / jsondb for data\n\nTech Stack: React, React Router, CSS / Tailwind, json-server\n\nDeadline: Sunday, 22 Dec, 11:59 PM\nJudging Criteria: UI Match (40%), Functionality (30%), Code Quality (20%), Responsiveness (10%)\n\nBest 3 projects will be featured on our Instagram page + Best project gets Internship Offer at Pratinik Infotech + ₹5000 Cash Prize.\n\nStart building now!",
+          "time": "4:00 pm",
+          "date": "Thursday",
+          "forwards": 26
+        },
+        {
+          "id": 505,
+          "title": "Doubt Session Tomorrow 6 PM - Google Meet Link",
+          "text": "Doubt Session Tomorrow 6 PM - Google Meet - All Doubts Will Be Cleared!\n\nWe are conducting doubt session tomorrow at 6 PM for all batches. You can ask any doubt related to HTML, CSS, JavaScript, React, Internship, Projects, Career.\n\nTiming: 6 PM - 7:30 PM\nPlatform: Google Meet\nLink will be shared tomorrow at 5:45 PM in this channel and WhatsApp groups\n\nPlease prepare your doubts in advance. Write them in a paper so you don't forget.\n\nAlso, we will give roadmap for next 30 days - How to become job ready in 30 days if you follow our plan.\n\nAttendance mandatory for all internship students.",
+          "time": "7:30 pm",
+          "date": "Thursday",
+          "forwards": 239
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "CODING ARMY",
+      "avatar": "https://ui-avatars.com/api/?name=CODING+ARMY&background=111827&color=EF4444&bold=true",
+      "lastMessage": "To all the vibe coders 😂",
+      "time": "Monday",
+      "date": "Monday",
+      "unread": 16,
+      "followers": "2.1M followers",
+      "followersCount": 2100000,
+      "messages": [
+        {
+          "id": 601,
+          "title": "To all the vibe coders 😂 - Stop Copy Paste",
+          "text": "To all the vibe coders 😂 - Stop Copy Pasting Code Without Understanding!\n\nI see many of you just copy paste code from ChatGPT and submit projects. This is called Vibe Coding. It looks cool but you learn nothing.\n\nCoding without understanding = Copy Paste Army - You will fail in interviews because interviewers will ask you to explain your code.\n\nMy advice: Type every line yourself. If you copy from ChatGPT, understand each line, add comments, and try to modify it yourself. That's how you learn.\n\nFrom tomorrow, I will start 100 Days DSA Challenge - 6 AM Daily. No excuses. If you really want to become developer, join this challenge.\n\nComment \"ARMY\" if you want to join. I will add you to private group.",
+          "time": "8:00 am",
+          "date": "Monday",
+          "forwards": 241
+        },
+        {
+          "id": 602,
+          "title": "🔥 DSA Roadmap - Day 1 - Start From Today",
+          "text": "🔥 DSA Roadmap - Day 1 - For Beginners - Start From Today Itself!\n\nMany of you ask - Where to start DSA? Here is simple roadmap that I followed to crack product based companies.\n\nWeek 1-2: Arrays - 30 Problems\nWeek 3-4: Strings - 25 Problems\nWeek 5-6: HashMap & Set - 20 Problems\nWeek 7-8: Two Pointers & Sliding Window - 25 Problems\nWeek 9-10: Stack & Queue - 20 Problems\nWeek 11-12: Linked List - 20 Problems\nWeek 13-16: Trees & BST - 30 Problems\nWeek 17-20: Graphs & DP - 40 Problems\n\nTotal 210 Problems - Enough to crack any company if you do it properly with understanding.\n\nDaily Routine: 1 Hour Theory + 2 Hours Problems + 30 Mins Revision\n\nI will share daily problem at 6 AM. Solve and post your solution in comments. I will review top solutions.\n\nNo more excuses. Start today.",
+          "time": "10:00 am",
+          "date": "Monday",
+          "forwards": 76
+        },
+        {
+          "id": 603,
+          "title": "New Video: Striver SDE Sheet Explained in Tamil",
+          "text": "https://youtu.be/codingarmy-dsa-tamil\n\nNew Video Out: Striver SDE Sheet Explained in Tamil - Complete Roadmap for Placements!\n\nIn this video I have explained:\n- What is Striver SDE Sheet\n- How to use it effectively\n- Which questions to do first if you have only 30 days\n- How to track progress\n- Common mistakes students make while doing SDE sheet\n\nThis video is in Tamil + English mix, so Tamil students can understand easily. Even if you are from other states, you can understand because I explain code in English.\n\nThis SDE sheet has 191 problems - If you complete it honestly, you can crack any company - TCS, Infosys, Zoho, Amazon.\n\nWatch now and share to your friends who are preparing for placements. Like, Comment, Subscribe ❤️",
+          "time": "12:30 pm",
+          "date": "Monday",
+          "forwards": 61
+        },
+        {
+          "id": 604,
+          "title": "Today's Challenge: Reverse a String Without Extra Space",
+          "text": "Today's Challenge: Reverse a String Without Using Extra Space - Easy Level But Tricky!\n\nProblem Statement:\nWrite a function that reverses a string. The input string is given as an array of characters s.\n\nYou must do this by modifying the input array in-place with O(1) extra memory.\n\nExample:\nInput: s = [\"h\",\"e\",\"l\",\"l\",\"o\"]\nOutput: [\"o\",\"l\",\"l\",\"e\",\"h\"]\n\nConstraints:\n1 <= s.length <= 10^5\ns[i] is a printable ascii character.\n\nApproach: Use Two Pointers - One at start, one at end, swap and move inward.\n\nComment your code in any language - C, C++, Java, Python, JavaScript. Best solution with clean code will be pinned tomorrow morning.\n\nTry without seeing solution. This will improve your logic.",
+          "time": "4:00 pm",
+          "date": "Monday",
+          "forwards": 254
+        },
+        {
+          "id": 605,
+          "title": "Motivation: 1 Year of Consistency > 4 Years of College",
+          "text": "Motivation: 1 Year of Consistency > 4 Years of College - Real Truth!\n\nI have seen students with 9 CGPA but no skills, and students with 6 CGPA but excellent skills getting 20 LPA offers. Difference is consistency.\n\nCollege gives you degree, but your consistency gives you skills and job.\n\nIf you code for 2 hours daily for next 1 year without break, you will be in top 1% of developers in your college. This is not motivation, this is fact. I have seen 100+ students do this.\n\nDon't wait for perfect time. Don't wait for semester to end. Don't wait for motivation. Start today. Even if you code for 30 mins today, it's better than 0 mins.\n\nYour future self will thank you for starting today.\n\nKeep Grinding Soldiers 💪 - Coding Army Family - 2.1M Strong",
+          "time": "7:30 pm",
+          "date": "Monday",
+          "forwards": 230
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Gen Z Duo",
+      "avatar": "https://ui-avatars.com/api/?name=Gen+Z+Duo&background=FACC15&color=000000&bold=true",
+      "lastMessage": "https://youtu.be/PyeL0BGumGA?si=mH92YJ2...",
+      "time": "20/11/2026",
+      "date": "20/11/2026",
+      "unread": 3,
+      "followers": "345K followers",
+      "followersCount": 345000,
+      "messages": [
+        {
+          "id": 701,
+          "title": "Gen Z Duo Vlog - Good Morning Update - Stay Active",
+          "text": "Gen Z Duo Vlog - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Gen Z Duo Vlog. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "20/11/2026",
+          "forwards": 349
+        },
+        {
+          "id": 702,
+          "title": "Gen Z Duo Vlog - Main Update - Full Details Inside",
+          "text": "Gen Z Duo Vlog - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Gen Z Duo Vlog - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: 20/11/2026 - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "20/11/2026",
+          "forwards": 86
+        },
+        {
+          "id": 703,
+          "title": "Gen Z Duo Vlog - Important Alert - Read Carefully",
+          "text": "Gen Z Duo Vlog - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Gen Z Duo Vlog. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 345K followers family.",
+          "time": "12:30 pm",
+          "date": "20/11/2026",
+          "forwards": 68
+        },
+        {
+          "id": 704,
+          "title": "Gen Z Duo Vlog - Resource / Link / PDF Shared",
+          "text": "Gen Z Duo Vlog - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Gen Z Duo Vlog.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/gen-z-duo-vlog-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "20/11/2026",
+          "forwards": 171
+        },
+        {
+          "id": 705,
+          "title": "Gen Z Duo Vlog - Tomorrow's Plan + Poll",
+          "text": "Gen Z Duo Vlog - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Gen Z Duo - 345K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "20/11/2026",
+          "forwards": 258
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Daily Job Updates & Career Growth",
+      "avatar": "https://ui-avatars.com/api/?name=Daily+Jobs&background=0F766E&color=FFFFFF&bold=true",
+      "lastMessage": "The channel \"Daily Job Updates & Career Growth\" w",
+      "time": "10/06/2026",
+      "date": "10/06/2026",
+      "unread": 0,
+      "followers": "98K followers",
+      "followersCount": 98000,
+      "messages": [
+        {
+          "id": 801,
+          "title": "Daily Job Tips - Good Morning Update - Stay Active",
+          "text": "Daily Job Tips - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Daily Job Tips. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "10/06/2026",
+          "forwards": 71
+        },
+        {
+          "id": 802,
+          "title": "Daily Job Tips - Main Update - Full Details Inside",
+          "text": "Daily Job Tips - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Daily Job Tips - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: 10/06/2026 - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "10/06/2026",
+          "forwards": 237
+        },
+        {
+          "id": 803,
+          "title": "Daily Job Tips - Important Alert - Read Carefully",
+          "text": "Daily Job Tips - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Daily Job Tips. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 98K followers family.",
+          "time": "12:30 pm",
+          "date": "10/06/2026",
+          "forwards": 202
+        },
+        {
+          "id": 804,
+          "title": "Daily Job Tips - Resource / Link / PDF Shared",
+          "text": "Daily Job Tips - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Daily Job Tips.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/daily-job-tips-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "10/06/2026",
+          "forwards": 245
+        },
+        {
+          "id": 805,
+          "title": "Daily Job Tips - Tomorrow's Plan + Poll",
+          "text": "Daily Job Tips - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Daily Job Updates & Career Growth - 98K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "10/06/2026",
+          "forwards": 85
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Fresher Jobs - Tamil Nadu",
+      "avatar": "https://ui-avatars.com/api/?name=Fresher+Jobs&background=16A34A&color=FFFFFF&bold=true",
+      "lastMessage": "TCS NQT 2026 Registration Open - Apply Now",
+      "time": "11:45 am",
+      "date": "Today",
+      "unread": 8,
+      "followers": "765K followers",
+      "followersCount": 765000,
+      "messages": [
+        {
+          "id": 901,
+          "title": "Fresher Jobs TN - Good Morning Update - Stay Active",
+          "text": "Fresher Jobs TN - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Fresher Jobs TN. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Today",
+          "forwards": 277
+        },
+        {
+          "id": 902,
+          "title": "Fresher Jobs TN - Main Update - Full Details Inside",
+          "text": "Fresher Jobs TN - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Fresher Jobs TN - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Today - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Today",
+          "forwards": 319
+        },
+        {
+          "id": 903,
+          "title": "Fresher Jobs TN - Important Alert - Read Carefully",
+          "text": "Fresher Jobs TN - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Fresher Jobs TN. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 765K followers family.",
+          "time": "12:30 pm",
+          "date": "Today",
+          "forwards": 184
+        },
+        {
+          "id": 904,
+          "title": "Fresher Jobs TN - Resource / Link / PDF Shared",
+          "text": "Fresher Jobs TN - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Fresher Jobs TN.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/fresher-jobs-tn-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Today",
+          "forwards": 286
+        },
+        {
+          "id": 905,
+          "title": "Fresher Jobs TN - Tomorrow's Plan + Poll",
+          "text": "Fresher Jobs TN - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Fresher Jobs - Tamil Nadu - 765K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Today",
+          "forwards": 98
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "UI/UX Design Daily",
+      "avatar": "https://ui-avatars.com/api/?name=UI+UX&background=9333EA&color=FFFFFF&bold=true",
+      "lastMessage": " Figma new Auto Layout trick you must try ✨",
+      "time": "10:20 am",
+      "date": "Today",
+      "unread": 2,
+      "followers": "432K followers",
+      "followersCount": 432000,
+      "messages": [
+        {
+          "id": 1001,
+          "title": "UI/UX Design - Good Morning Update - Stay Active",
+          "text": "UI/UX Design - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to UI/UX Design. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Today",
+          "forwards": 261
+        },
+        {
+          "id": 1002,
+          "title": "UI/UX Design - Main Update - Full Details Inside",
+          "text": "UI/UX Design - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: UI/UX Design - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Today - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Today",
+          "forwards": 328
+        },
+        {
+          "id": 1003,
+          "title": "UI/UX Design - Important Alert - Read Carefully",
+          "text": "UI/UX Design - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of UI/UX Design. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 432K followers family.",
+          "time": "12:30 pm",
+          "date": "Today",
+          "forwards": 255
+        },
+        {
+          "id": 1004,
+          "title": "UI/UX Design - Resource / Link / PDF Shared",
+          "text": "UI/UX Design - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for UI/UX Design.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/ui/ux-design-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Today",
+          "forwards": 195
+        },
+        {
+          "id": 1005,
+          "title": "UI/UX Design - Tomorrow's Plan + Poll",
+          "text": "UI/UX Design - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting UI/UX Design Daily - 432K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Today",
+          "forwards": 314
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Python Developers Hub",
+      "avatar": "https://ui-avatars.com/api/?name=Python+Hub&background=306998&color=FFD43B&bold=true",
+      "lastMessage": "Python Interview Questions PDF is out 🐍",
+      "time": "9:05 am",
+      "date": "Today",
+      "unread": 0,
+      "followers": "689K followers",
+      "followersCount": 689000,
+      "messages": [
+        {
+          "id": 1101,
+          "title": "Python Hub - Good Morning Update - Stay Active",
+          "text": "Python Hub - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Python Hub. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Today",
+          "forwards": 36
+        },
+        {
+          "id": 1102,
+          "title": "Python Hub - Main Update - Full Details Inside",
+          "text": "Python Hub - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Python Hub - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Today - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Today",
+          "forwards": 287
+        },
+        {
+          "id": 1103,
+          "title": "Python Hub - Important Alert - Read Carefully",
+          "text": "Python Hub - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Python Hub. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 689K followers family.",
+          "time": "12:30 pm",
+          "date": "Today",
+          "forwards": 333
+        },
+        {
+          "id": 1104,
+          "title": "Python Hub - Resource / Link / PDF Shared",
+          "text": "Python Hub - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Python Hub.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/python-hub-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Today",
+          "forwards": 44
+        },
+        {
+          "id": 1105,
+          "title": "Python Hub - Tomorrow's Plan + Poll",
+          "text": "Python Hub - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Python Developers Hub - 689K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Today",
+          "forwards": 313
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Government Jobs Alert",
+      "avatar": "https://ui-avatars.com/api/?name=Govt+Jobs&background=DC2626&color=FFFFFF&bold=true",
+      "lastMessage": "TNPSC Group 4 Hall Ticket Released!",
+      "time": "Yesterday",
+      "date": "Yesterday",
+      "unread": 25,
+      "followers": "1.8M followers",
+      "followersCount": 1800000,
+      "messages": [
+        {
+          "id": 1201,
+          "title": "Govt Jobs - Good Morning Update - Stay Active",
+          "text": "Govt Jobs - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Govt Jobs. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Yesterday",
+          "forwards": 307
+        },
+        {
+          "id": 1202,
+          "title": "Govt Jobs - Main Update - Full Details Inside",
+          "text": "Govt Jobs - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Govt Jobs - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Yesterday - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Yesterday",
+          "forwards": 287
+        },
+        {
+          "id": 1203,
+          "title": "Govt Jobs - Important Alert - Read Carefully",
+          "text": "Govt Jobs - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Govt Jobs. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 1.8M followers family.",
+          "time": "12:30 pm",
+          "date": "Yesterday",
+          "forwards": 331
+        },
+        {
+          "id": 1204,
+          "title": "Govt Jobs - Resource / Link / PDF Shared",
+          "text": "Govt Jobs - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Govt Jobs.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/govt-jobs-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Yesterday",
+          "forwards": 35
+        },
+        {
+          "id": 1205,
+          "title": "Govt Jobs - Tomorrow's Plan + Poll",
+          "text": "Govt Jobs - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Government Jobs Alert - 1.8M followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Yesterday",
+          "forwards": 338
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Aptitude & DSA Practice",
+      "avatar": "https://ui-avatars.com/api/?name=DSA&background=111827&color=22C55E&bold=true",
+      "lastMessage": "Day 45: Two Sum - Solve in 10 mins",
+      "time": "Yesterday",
+      "date": "Yesterday",
+      "unread": 4,
+      "followers": "312K followers",
+      "followersCount": 312000,
+      "messages": [
+        {
+          "id": 1301,
+          "title": "DSA Practice - Good Morning Update - Stay Active",
+          "text": "DSA Practice - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to DSA Practice. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Yesterday",
+          "forwards": 25
+        },
+        {
+          "id": 1302,
+          "title": "DSA Practice - Main Update - Full Details Inside",
+          "text": "DSA Practice - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: DSA Practice - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Yesterday - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Yesterday",
+          "forwards": 55
+        },
+        {
+          "id": 1303,
+          "title": "DSA Practice - Important Alert - Read Carefully",
+          "text": "DSA Practice - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of DSA Practice. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 312K followers family.",
+          "time": "12:30 pm",
+          "date": "Yesterday",
+          "forwards": 96
+        },
+        {
+          "id": 1304,
+          "title": "DSA Practice - Resource / Link / PDF Shared",
+          "text": "DSA Practice - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for DSA Practice.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/dsa-practice-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Yesterday",
+          "forwards": 69
+        },
+        {
+          "id": 1305,
+          "title": "DSA Practice - Tomorrow's Plan + Poll",
+          "text": "DSA Practice - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Aptitude & DSA Practice - 312K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Yesterday",
+          "forwards": 91
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Startup News India",
+      "avatar": "https://ui-avatars.com/api/?name=Startup+News&background=F97316&color=FFFFFF&bold=true",
+      "lastMessage": " Zepto raises $450M - New unicorn 🦄",
+      "time": "Saturday",
+      "date": "Saturday",
+      "unread": 0,
+      "followers": "923K followers",
+      "followersCount": 923000,
+      "messages": [
+        {
+          "id": 1401,
+          "title": "Startup News - Good Morning Update - Stay Active",
+          "text": "Startup News - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Startup News. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Saturday",
+          "forwards": 261
+        },
+        {
+          "id": 1402,
+          "title": "Startup News - Main Update - Full Details Inside",
+          "text": "Startup News - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Startup News - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Saturday - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Saturday",
+          "forwards": 277
+        },
+        {
+          "id": 1403,
+          "title": "Startup News - Important Alert - Read Carefully",
+          "text": "Startup News - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Startup News. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 923K followers family.",
+          "time": "12:30 pm",
+          "date": "Saturday",
+          "forwards": 51
+        },
+        {
+          "id": 1404,
+          "title": "Startup News - Resource / Link / PDF Shared",
+          "text": "Startup News - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Startup News.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/startup-news-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Saturday",
+          "forwards": 244
+        },
+        {
+          "id": 1405,
+          "title": "Startup News - Tomorrow's Plan + Poll",
+          "text": "Startup News - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Startup News India - 923K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Saturday",
+          "forwards": 177
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Free Courses & Certificates",
+      "avatar": "https://ui-avatars.com/api/?name=Free+Courses&background=2563EB&color=FFFFFF&bold=true",
+      "lastMessage": "Google Data Analytics Course FREE for 7 days",
+      "time": "Friday",
+      "date": "Friday",
+      "unread": 11,
+      "followers": "1.1M followers",
+      "followersCount": 1100000,
+      "messages": [
+        {
+          "id": 1501,
+          "title": "Free Courses - Good Morning Update - Stay Active",
+          "text": "Free Courses - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Free Courses. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Friday",
+          "forwards": 94
+        },
+        {
+          "id": 1502,
+          "title": "Free Courses - Main Update - Full Details Inside",
+          "text": "Free Courses - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Free Courses - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Friday - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Friday",
+          "forwards": 316
+        },
+        {
+          "id": 1503,
+          "title": "Free Courses - Important Alert - Read Carefully",
+          "text": "Free Courses - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Free Courses. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 1.1M followers family.",
+          "time": "12:30 pm",
+          "date": "Friday",
+          "forwards": 301
+        },
+        {
+          "id": 1504,
+          "title": "Free Courses - Resource / Link / PDF Shared",
+          "text": "Free Courses - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Free Courses.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/free-courses-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Friday",
+          "forwards": 336
+        },
+        {
+          "id": 1505,
+          "title": "Free Courses - Tomorrow's Plan + Poll",
+          "text": "Free Courses - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Free Courses & Certificates - 1.1M followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Friday",
+          "forwards": 281
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Chennai Techies",
+      "avatar": "https://ui-avatars.com/api/?name=Chennai+Tech&background=0EA5E9&color=FFFFFF&bold=true",
+      "lastMessage": "Meetup this Sunday at Tidel Park - Confirm?",
+      "time": "Thursday",
+      "date": "Thursday",
+      "unread": 1,
+      "followers": "67K followers",
+      "followersCount": 67000,
+      "messages": [
+        {
+          "id": 1601,
+          "title": "Chennai Techies - Good Morning Update - Stay Active",
+          "text": "Chennai Techies - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Chennai Techies. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Thursday",
+          "forwards": 326
+        },
+        {
+          "id": 1602,
+          "title": "Chennai Techies - Main Update - Full Details Inside",
+          "text": "Chennai Techies - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Chennai Techies - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Thursday - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Thursday",
+          "forwards": 139
+        },
+        {
+          "id": 1603,
+          "title": "Chennai Techies - Important Alert - Read Carefully",
+          "text": "Chennai Techies - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Chennai Techies. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 67K followers family.",
+          "time": "12:30 pm",
+          "date": "Thursday",
+          "forwards": 163
+        },
+        {
+          "id": 1604,
+          "title": "Chennai Techies - Resource / Link / PDF Shared",
+          "text": "Chennai Techies - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Chennai Techies.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/chennai-techies-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Thursday",
+          "forwards": 57
+        },
+        {
+          "id": 1605,
+          "title": "Chennai Techies - Tomorrow's Plan + Poll",
+          "text": "Chennai Techies - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Chennai Techies - 67K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Thursday",
+          "forwards": 246
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Work From Home Jobs",
+      "avatar": "https://ui-avatars.com/api/?name=WFH+Jobs&background=059669&color=FFFFFF&bold=true",
+      "lastMessage": "Remote Data Entry Job - ₹25k/month, No Exp",
+      "time": "Wednesday",
+      "date": "Wednesday",
+      "unread": 9,
+      "followers": "890K followers",
+      "followersCount": 890000,
+      "messages": [
+        {
+          "id": 1701,
+          "title": "WFH Jobs - Good Morning Update - Stay Active",
+          "text": "WFH Jobs - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to WFH Jobs. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "Wednesday",
+          "forwards": 48
+        },
+        {
+          "id": 1702,
+          "title": "WFH Jobs - Main Update - Full Details Inside",
+          "text": "WFH Jobs - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: WFH Jobs - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: Wednesday - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "Wednesday",
+          "forwards": 306
+        },
+        {
+          "id": 1703,
+          "title": "WFH Jobs - Important Alert - Read Carefully",
+          "text": "WFH Jobs - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of WFH Jobs. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 890K followers family.",
+          "time": "12:30 pm",
+          "date": "Wednesday",
+          "forwards": 105
+        },
+        {
+          "id": 1704,
+          "title": "WFH Jobs - Resource / Link / PDF Shared",
+          "text": "WFH Jobs - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for WFH Jobs.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/wfh-jobs-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "Wednesday",
+          "forwards": 136
+        },
+        {
+          "id": 1705,
+          "title": "WFH Jobs - Tomorrow's Plan + Poll",
+          "text": "WFH Jobs - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Work From Home Jobs - 890K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "Wednesday",
+          "forwards": 176
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "name": "AI & Machine Learning",
+      "avatar": "https://ui-avatars.com/api/?name=AI+ML&background=000000&color=00E5FF&bold=true",
+      "lastMessage": "ChatGPT-5 vs Gemini - Full Comparison Video",
+      "time": "18/11/2026",
+      "date": "18/11/2026",
+      "unread": 0,
+      "followers": "1.5M followers",
+      "followersCount": 1500000,
+      "messages": [
+        {
+          "id": 1801,
+          "title": "AI ML - Good Morning Update - Stay Active",
+          "text": "AI ML - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to AI ML. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "18/11/2026",
+          "forwards": 321
+        },
+        {
+          "id": 1802,
+          "title": "AI ML - Main Update - Full Details Inside",
+          "text": "AI ML - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: AI ML - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: 18/11/2026 - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "18/11/2026",
+          "forwards": 207
+        },
+        {
+          "id": 1803,
+          "title": "AI ML - Important Alert - Read Carefully",
+          "text": "AI ML - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of AI ML. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 1.5M followers family.",
+          "time": "12:30 pm",
+          "date": "18/11/2026",
+          "forwards": 260
+        },
+        {
+          "id": 1804,
+          "title": "AI ML - Resource / Link / PDF Shared",
+          "text": "AI ML - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for AI ML.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/ai-ml-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "18/11/2026",
+          "forwards": 222
+        },
+        {
+          "id": 1805,
+          "title": "AI ML - Tomorrow's Plan + Poll",
+          "text": "AI ML - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting AI & Machine Learning - 1.5M followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "18/11/2026",
+          "forwards": 39
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "name": "Bank & SSC Exams",
+      "avatar": "https://ui-avatars.com/api/?name=Bank+SSC&background=7C3AED&color=FFFFFF&bold=true",
+      "lastMessage": "IBPS PO Admit Card Out - Download Link Inside",
+      "time": "15/11/2026",
+      "date": "15/11/2026",
+      "unread": 5,
+      "followers": "645K followers",
+      "followersCount": 645000,
+      "messages": [
+        {
+          "id": 1901,
+          "title": "Bank SSC - Good Morning Update - Stay Active",
+          "text": "Bank SSC - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Bank SSC. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "15/11/2026",
+          "forwards": 111
+        },
+        {
+          "id": 1902,
+          "title": "Bank SSC - Main Update - Full Details Inside",
+          "text": "Bank SSC - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Bank SSC - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: 15/11/2026 - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "15/11/2026",
+          "forwards": 48
+        },
+        {
+          "id": 1903,
+          "title": "Bank SSC - Important Alert - Read Carefully",
+          "text": "Bank SSC - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Bank SSC. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 645K followers family.",
+          "time": "12:30 pm",
+          "date": "15/11/2026",
+          "forwards": 233
+        },
+        {
+          "id": 1904,
+          "title": "Bank SSC - Resource / Link / PDF Shared",
+          "text": "Bank SSC - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Bank SSC.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/bank-ssc-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "15/11/2026",
+          "forwards": 100
+        },
+        {
+          "id": 1905,
+          "title": "Bank SSC - Tomorrow's Plan + Poll",
+          "text": "Bank SSC - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Bank & SSC Exams - 645K followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "15/11/2026",
+          "forwards": 61
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "Tamil Meme Factory",
+      "avatar": "https://ui-avatars.com/api/?name=Tamil+Memes&background=FDE047&color=000000&bold=true",
+      "lastMessage": "New meme dropped 😂🔥 Tag your friend",
+      "time": "02/11/2026",
+      "date": "02/11/2026",
+      "unread": 0,
+      "followers": "2.8M followers",
+      "followersCount": 2800000,
+      "messages": [
+        {
+          "id": 2001,
+          "title": "Meme Factory - Good Morning Update - Stay Active",
+          "text": "Meme Factory - Good Morning Update\n\nHope you are doing well. Today we have lined up 5+ valuable updates for you related to Meme Factory. We work daily to bring you only verified and useful content. No spam, no fake news.\n\nOur team spends 3-4 hours daily researching each opportunity to make sure you get only the best. We request you to share this channel with your friends who might benefit from this content.\n\nTurn on notifications and stay active. More updates coming today evening. Let's make today productive.",
+          "time": "8:00 am",
+          "date": "02/11/2026",
+          "forwards": 319
+        },
+        {
+          "id": 2002,
+          "title": "Meme Factory - Main Update - Full Details Inside",
+          "text": "Meme Factory - Main Update - Full Details, Eligibility, Benefits and How To Apply\n\n💼 Topic: Meme Factory - Latest Opportunity / Update / News\n🎓 Eligibility: Open for all interested candidates - Students, Freshers, Professionals\n💰 Benefits: Depends on category - Salary / Stipend / Certificate / Learning / Entertainment\n📍 Location: Pan India + Online + Offline based on update\n📅 Date: 02/11/2026 - Apply / Watch / Read Before Deadline\n\n✅ What You Get: Detailed explanation, step by step process, official link, pro tips, common mistakes to avoid\n✅ Why This Is Important: This is trending now and many students are asking about it, so we compiled full information for you\n\nWe have also added official links, preparation tips, and resume tips where applicable. Please read full message carefully before asking doubts in comments.\n\nShare this with your friends who are looking for similar opportunities.",
+          "time": "10:00 am",
+          "date": "02/11/2026",
+          "forwards": 64
+        },
+        {
+          "id": 2003,
+          "title": "Meme Factory - Important Alert - Read Carefully",
+          "text": "Meme Factory - Important Alert - Please Read Carefully - This Will Save Your Time and Money\n\nWe are seeing many fake messages circulating in the name of Meme Factory. Some pages are copying our content and asking for money. Please be aware.\n\nWe NEVER ask for money. All our content is FREE. We share only official links. We never DM you for jobs or courses. If someone DMs you asking for money in our name, it's 100% scam.\n\nHow to identify fake: They ask for registration fees, they promise guaranteed job, they have no official website, they ask for personal bank details.\n\nStay safe and always verify from official sources. If you have doubt, ask us in comments. We reply within 24 hours.\n\nWe care about our 2.8M followers family.",
+          "time": "12:30 pm",
+          "date": "02/11/2026",
+          "forwards": 210
+        },
+        {
+          "id": 2004,
+          "title": "Meme Factory - Resource / Link / PDF Shared",
+          "text": "Meme Factory - Resource / Link / PDF / Video Shared - Download Now\n\nAs promised, here is the resource we talked about in previous message. This resource contains everything you need for Meme Factory.\n\nContent Inside Resource:\n1. Complete roadmap for beginners to advanced\n2. 50+ most asked questions with answers\n3. Official links and how to apply\n4. Tips from industry experts\n5. Common mistakes to avoid\n\nThis resource is completely FREE and has been used by 10,000+ students already. Download now and save it for future reference.\n\nLink: https://example.com/meme-factory-resource\n\nIf link doesn't work, try again after 10 minutes or check our website. Sometimes server is busy due to high traffic.\n\nDon't forget to share this resource with your friends.",
+          "time": "4:00 pm",
+          "date": "02/11/2026",
+          "forwards": 217
+        },
+        {
+          "id": 2005,
+          "title": "Meme Factory - Tomorrow's Plan + Poll",
+          "text": "Meme Factory - Tomorrow's Plan + Poll - Vote What You Want Next\n\nWe are planning tomorrow's content based on your voting. Your vote matters a lot to us because we want to post what you actually need, not what we think you need.\n\nOptions for Tomorrow:\n1. More job updates / more technical content\n2. Resume tips / Interview preparation\n3. Free resources / PDFs / Notes\n4. Live session / Webinar / Q&A\n\nHow to vote? Just comment 1 / 2 / 3 / 4 in our discussion group or reply to this message. The option with highest votes will be posted tomorrow at 8 AM sharp.\n\nAlso, if you have any specific request or doubt, mention in comments. We read all comments daily evening.\n\nThank you for supporting Tamil Meme Factory - 2.8M followers Family. We will keep bringing best content for you.",
+          "time": "7:30 pm",
+          "date": "02/11/2026",
+          "forwards": 257
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "id": "1",
+      "title": "Profile",
+      "subtitle": "Name, profile picture, username",
+      "icon": "bi-person-circle",
+      "route": "/settings/profile",
+      "color": "",
+      "isLogout": false
+    },
+    {
+      "id": "2",
+      "title": "Account",
+      "subtitle": "Security notifications, account info",
+      "icon": "bi-key",
+      "route": "/settings/account",
+      "color": "",
+      "isLogout": false
+    },
+    {
+      "id": "3",
+      "title": "Privacy",
+      "subtitle": "Blocked contacts, disappearing messages",
+      "icon": "bi-lock",
+      "route": "/settings/privacy",
+      "color": "",
+      "isLogout": false
+    },
+    {
+      "id": "4",
+      "title": "Chats",
+      "subtitle": "Theme, wallpaper, chat settings",
+      "icon": "bi-chat-left-text",
+      "route": "/settings/chats",
+      "color": "",
+      "isLogout": false
+    },
+    {
+      "id": "5",
+      "title": "Notifications",
+      "subtitle": "Messages, groups, sounds",
+      "icon": "bi-bell",
+      "route": "/settings/notifications",
+      "color": "",
+      "isLogout": false
+    },
+    {
+      "id": "6",
+      "title": "Keyboard shortcuts",
+      "subtitle": "Quick actions",
+      "icon": "bi-keyboard",
+      "route": "/settings/keyboard-shortcuts",
+      "color": "",
+      "isLogout": false
+    },
+    {
+      "id": "7",
+      "title": "Help and feedback",
+      "subtitle": "Help centre, contact us, privacy policy",
+      "icon": "bi-question-circle",
+      "route": "/settings/help-feedback",
+      "color": "",
+      "isLogout": false
+    },
+    {
+      "id": "8",
+      "title": "Log out",
+      "subtitle": "",
+      "icon": "bi-box-arrow-right",
+      "route": "/logout",
+      "color": "text-danger",
+      "isLogout": true
+    }
+  ],
+  "messages": [
+    {
+      "id": "1",
+      "chatId": 1,
+      "text": "bro, you won't believe what happened today 😭",
+      "sender": false,
+      "time": "9:07 am"
+    },
+    {
+      "id": "2",
+      "chatId": 1,
+      "text": "what happened da? tell fast",
+      "sender": true,
+      "time": "9:17 am"
+    },
+    {
+      "id": "3",
+      "chatId": 1,
+      "text": "i met our school crush in metro today lol",
+      "sender": false,
+      "time": "9:20 am"
+    },
+    {
+      "id": "4",
+      "chatId": 1,
+      "text": "no way 😂 what did you do?",
+      "sender": true,
+      "time": "9:27 am"
+    },
+    {
+      "id": "5",
+      "chatId": 1,
+      "text": "i pretended i didn't see her and ran away 🤣",
+      "sender": false,
+      "time": "9:37 am"
+    },
+    {
+      "id": "6",
+      "chatId": 1,
+      "text": "same old you 😂",
+      "sender": true,
+      "time": "9:43 am"
+    },
+    {
+      "id": "7",
+      "chatId": 1,
+      "text": "btw did you see that reel i sent?",
+      "sender": false,
+      "time": "9:51 am"
+    },
+    {
+      "id": "8",
+      "chatId": 1,
+      "text": "yeah i saw, so relatable to our college life",
+      "sender": true,
+      "time": "9:57 am"
+    },
+    {
+      "id": "9",
+      "chatId": 1,
+      "text": "that was exactly us in canteen",
+      "sender": false,
+      "time": "10:05 am"
+    },
+    {
+      "id": "10",
+      "chatId": 1,
+      "text": "yeah remember that fight for last samosa?",
+      "sender": true,
+      "time": "10:10 am"
+    },
+    {
+      "id": "11",
+      "chatId": 1,
+      "text": "how can i forget 😭 full canteen laughed",
+      "sender": false,
+      "time": "10:14 am"
+    },
+    {
+      "id": "12",
+      "chatId": 1,
+      "text": "good old days da",
+      "sender": true,
+      "time": "10:19 am"
+    },
+    {
+      "id": "13",
+      "chatId": 1,
+      "text": "btw are we meeting tomorrow?",
+      "sender": false,
+      "time": "10:27 am"
+    },
+    {
+      "id": "14",
+      "chatId": 1,
+      "text": "yeah 6pm at forum mall, okay?",
+      "sender": true,
+      "time": "10:30 am"
+    },
+    {
+      "id": "15",
+      "chatId": 1,
+      "text": "okay done 👍 don't be late",
+      "sender": false,
+      "time": "10:33 am"
+    },
+    {
+      "id": "16",
+      "chatId": 1,
+      "text": "i won't, you don't be late this time",
+      "sender": true,
+      "time": "10:35 am"
+    },
+    {
+      "id": "17",
+      "chatId": 1,
+      "text": "bye, good night 🌙",
+      "sender": false,
+      "time": "10:40 am"
+    },
+    {
+      "id": "18",
+      "chatId": 1,
+      "text": "good night, see you tomorrow",
+      "sender": true,
+      "time": "10:46 am"
+    },
+    {
+      "id": "19",
+      "chatId": 2,
+      "text": "good morning",
+      "sender": false,
+      "time": "9:03 am"
+    },
+    {
+      "id": "20",
+      "chatId": 2,
+      "text": "please share the sales report by 11 am",
+      "sender": false,
+      "time": "9:06 am"
+    },
+    {
+      "id": "21",
+      "chatId": 2,
+      "text": "good morning sir, i will share it by 10:30 am",
+      "sender": true,
+      "time": "9:09 am"
+    },
+    {
+      "id": "22",
+      "chatId": 2,
+      "text": "also include last week's data and revenue chart",
+      "sender": false,
+      "time": "9:19 am"
+    },
+    {
+      "id": "23",
+      "chatId": 2,
+      "text": "noted sir, i will include sales, revenue and profit sheet",
+      "sender": true,
+      "time": "9:29 am"
+    },
+    {
+      "id": "24",
+      "chatId": 2,
+      "text": "thank you",
+      "sender": false,
+      "time": "9:35 am"
+    },
+    {
+      "id": "25",
+      "chatId": 2,
+      "text": "sir, i have shared the report in mail",
+      "sender": true,
+      "time": "9:43 am"
+    },
+    {
+      "id": "26",
+      "chatId": 2,
+      "text": "received, looks good",
+      "sender": false,
+      "time": "9:50 am"
+    },
+    {
+      "id": "27",
+      "chatId": 2,
+      "text": "thank you sir",
+      "sender": true,
+      "time": "9:57 am"
+    },
+    {
+      "id": "28",
+      "chatId": 2,
+      "text": "please join 11 am meeting, client call is scheduled",
+      "sender": false,
+      "time": "10:02 am"
+    },
+    {
+      "id": "29",
+      "chatId": 2,
+      "text": "yes sir, i will join on time",
+      "sender": true,
+      "time": "10:08 am"
+    },
+    {
+      "id": "30",
+      "chatId": 2,
+      "text": "also prepare ppt for tomorrow's review meeting",
+      "sender": false,
+      "time": "10:18 am"
+    },
+    {
+      "id": "31",
+      "chatId": 2,
+      "text": "okay sir, i will prepare and share tonight before 8 pm",
+      "sender": true,
+      "time": "10:24 am"
+    },
+    {
+      "id": "32",
+      "chatId": 2,
+      "text": "good, also add q4 projections",
+      "sender": false,
+      "time": "10:29 am"
+    },
+    {
+      "id": "33",
+      "chatId": 2,
+      "text": "yes sir, i will add q4 projections also",
+      "sender": true,
+      "time": "10:31 am"
+    },
+    {
+      "id": "34",
+      "chatId": 2,
+      "text": "thank you, well done",
+      "sender": false,
+      "time": "10:36 am"
+    },
+    {
+      "id": "35",
+      "chatId": 2,
+      "text": "thank you sir",
+      "sender": true,
+      "time": "10:39 am"
+    },
+    {
+      "id": "36",
+      "chatId": 2,
+      "text": "see you tomorrow",
+      "sender": false,
+      "time": "10:49 am"
+    },
+    {
+      "id": "37",
+      "chatId": 3,
+      "text": "good morning everyone ☀️",
+      "sender": false,
+      "time": "9:10 am"
+    },
+    {
+      "id": "38",
+      "chatId": 3,
+      "text": "mom: dinner at home on sunday? everyone come?",
+      "sender": false,
+      "time": "9:12 am"
+    },
+    {
+      "id": "39",
+      "chatId": 3,
+      "text": "i will come by 7pm ma 😊",
+      "sender": true,
+      "time": "9:19 am"
+    },
+    {
+      "id": "40",
+      "chatId": 3,
+      "text": "dad: yes, i will be there",
+      "sender": false,
+      "time": "9:25 am"
+    },
+    {
+      "id": "41",
+      "chatId": 3,
+      "text": "sis: i have class till 6, will come late",
+      "sender": false,
+      "time": "9:30 am"
+    },
+    {
+      "id": "42",
+      "chatId": 3,
+      "text": "mom: okay kids, i will make biryani 🍗",
+      "sender": false,
+      "time": "9:33 am"
+    },
+    {
+      "id": "43",
+      "chatId": 3,
+      "text": "wow super ma ❤️",
+      "sender": true,
+      "time": "9:43 am"
+    },
+    {
+      "id": "44",
+      "chatId": 3,
+      "text": "dad: don't forget to bring sweets from a2b",
+      "sender": false,
+      "time": "9:50 am"
+    },
+    {
+      "id": "45",
+      "chatId": 3,
+      "text": "okay dad, i will bring",
+      "sender": true,
+      "time": "9:52 am"
+    },
+    {
+      "id": "46",
+      "chatId": 3,
+      "text": "sis: i want chocolate ice cream",
+      "sender": false,
+      "time": "9:59 am"
+    },
+    {
+      "id": "47",
+      "chatId": 3,
+      "text": "okay i will bring for you",
+      "sender": true,
+      "time": "10:09 am"
+    },
+    {
+      "id": "48",
+      "chatId": 3,
+      "text": "mom: come soon, don't be late, food will get cold",
+      "sender": false,
+      "time": "10:19 am"
+    },
+    {
+      "id": "49",
+      "chatId": 3,
+      "text": "okay ma, i will start by 6:30",
+      "sender": true,
+      "time": "10:28 am"
+    },
+    {
+      "id": "50",
+      "chatId": 3,
+      "text": "dad: drive carefully",
+      "sender": false,
+      "time": "10:33 am"
+    },
+    {
+      "id": "51",
+      "chatId": 3,
+      "text": "yes dad",
+      "sender": true,
+      "time": "10:40 am"
+    },
+    {
+      "id": "52",
+      "chatId": 3,
+      "text": "mom: love you all ❤️",
+      "sender": false,
+      "time": "10:49 am"
+    },
+    {
+      "id": "53",
+      "chatId": 3,
+      "text": "love you too ma",
+      "sender": true,
+      "time": "10:59 am"
+    },
+    {
+      "id": "54",
+      "chatId": 3,
+      "text": "dad: see you on sunday",
+      "sender": false,
+      "time": "11:09 am"
+    },
+    {
+      "id": "55",
+      "chatId": 4,
+      "text": "morning, meeting moved to 11 am, don't be late",
+      "sender": false,
+      "time": "9:08 am"
+    },
+    {
+      "id": "56",
+      "chatId": 4,
+      "text": "okay noted, thanks for informing",
+      "sender": true,
+      "time": "9:10 am"
+    },
+    {
+      "id": "57",
+      "chatId": 4,
+      "text": "manager asked for ppt, did you finish?",
+      "sender": false,
+      "time": "9:15 am"
+    },
+    {
+      "id": "58",
+      "chatId": 4,
+      "text": "yes, i have completed and shared in group",
+      "sender": true,
+      "time": "9:23 am"
+    },
+    {
+      "id": "59",
+      "chatId": 4,
+      "text": "great, can you also share excel sheet?",
+      "sender": false,
+      "time": "9:27 am"
+    },
+    {
+      "id": "60",
+      "chatId": 4,
+      "text": "yeah, i will share in 10 mins",
+      "sender": true,
+      "time": "9:34 am"
+    },
+    {
+      "id": "61",
+      "chatId": 4,
+      "text": "thanks",
+      "sender": false,
+      "time": "9:44 am"
+    },
+    {
+      "id": "62",
+      "chatId": 4,
+      "text": "welcome",
+      "sender": true,
+      "time": "9:53 am"
+    },
+    {
+      "id": "63",
+      "chatId": 4,
+      "text": "lunch at 1pm? canteen?",
+      "sender": false,
+      "time": "9:59 am"
+    },
+    {
+      "id": "64",
+      "chatId": 4,
+      "text": "yeah, let's go together",
+      "sender": true,
+      "time": "10:09 am"
+    },
+    {
+      "id": "65",
+      "chatId": 4,
+      "text": "client mail came, check your inbox",
+      "sender": false,
+      "time": "10:16 am"
+    },
+    {
+      "id": "66",
+      "chatId": 4,
+      "text": "okay i saw, i will reply now",
+      "sender": true,
+      "time": "10:18 am"
+    },
+    {
+      "id": "67",
+      "chatId": 4,
+      "text": "good, thank you",
+      "sender": false,
+      "time": "10:23 am"
+    },
+    {
+      "id": "68",
+      "chatId": 4,
+      "text": "done, replied",
+      "sender": true,
+      "time": "10:31 am"
+    },
+    {
+      "id": "69",
+      "chatId": 4,
+      "text": "great",
+      "sender": false,
+      "time": "10:41 am"
+    },
+    {
+      "id": "70",
+      "chatId": 4,
+      "text": "see you in meeting",
+      "sender": true,
+      "time": "10:51 am"
+    },
+    {
+      "id": "71",
+      "chatId": 4,
+      "text": "yeah see you",
+      "sender": false,
+      "time": "10:57 am"
+    },
+    {
+      "id": "72",
+      "chatId": 4,
+      "text": "okay",
+      "sender": true,
+      "time": "10:59 am"
+    },
+    {
+      "id": "73",
+      "chatId": 5,
+      "text": "Ask me anything",
+      "sender": false,
+      "time": "9:03 am"
+    },
+    {
+      "id": "91",
+      "chatId": 6,
+      "text": "rahul: use usestate for this, not usereducer, simple case",
+      "sender": false,
+      "time": "9:07 am"
+    },
+    {
+      "id": "92",
+      "chatId": 6,
+      "text": "okay rahul, i will try that",
+      "sender": true,
+      "time": "9:13 am"
+    },
+    {
+      "id": "93",
+      "chatId": 6,
+      "text": "arun: anyone knows how to fix cors error in vite?",
+      "sender": false,
+      "time": "9:23 am"
+    },
+    {
+      "id": "94",
+      "chatId": 6,
+      "text": "try proxy in vite.config.js, i faced same",
+      "sender": true,
+      "time": "9:26 am"
+    },
+    {
+      "id": "95",
+      "chatId": 6,
+      "text": "arun: thanks bro, working now",
+      "sender": false,
+      "time": "9:34 am"
+    },
+    {
+      "id": "96",
+      "chatId": 6,
+      "text": "rahul: yeah that works, i also use same",
+      "sender": false,
+      "time": "9:43 am"
+    },
+    {
+      "id": "97",
+      "chatId": 6,
+      "text": "neha: guys, tomorrow meetup at tidel park?",
+      "sender": false,
+      "time": "9:49 am"
+    },
+    {
+      "id": "98",
+      "chatId": 6,
+      "text": "yes i will come 👍 what time?",
+      "sender": true,
+      "time": "9:55 am"
+    },
+    {
+      "id": "99",
+      "chatId": 6,
+      "text": "neha: 10 am, food court",
+      "sender": false,
+      "time": "9:57 am"
+    },
+    {
+      "id": "100",
+      "chatId": 6,
+      "text": "okay noted",
+      "sender": true,
+      "time": "10:05 am"
+    },
+    {
+      "id": "101",
+      "chatId": 6,
+      "text": "rahul: bring laptop, live coding session for hooks",
+      "sender": false,
+      "time": "10:09 am"
+    },
+    {
+      "id": "102",
+      "chatId": 6,
+      "text": "okay i will bring",
+      "sender": true,
+      "time": "10:16 am"
+    },
+    {
+      "id": "103",
+      "chatId": 6,
+      "text": "arun: i will bring snacks 😂",
+      "sender": false,
+      "time": "10:18 am"
+    },
+    {
+      "id": "104",
+      "chatId": 6,
+      "text": "super 😂",
+      "sender": true,
+      "time": "10:20 am"
+    },
+    {
+      "id": "105",
+      "chatId": 6,
+      "text": "neha: don't be late",
+      "sender": false,
+      "time": "10:28 am"
+    },
+    {
+      "id": "106",
+      "chatId": 6,
+      "text": "i won't",
+      "sender": true,
+      "time": "10:34 am"
+    },
+    {
+      "id": "107",
+      "chatId": 6,
+      "text": "rahul: see you tomorrow",
+      "sender": false,
+      "time": "10:42 am"
+    },
+    {
+      "id": "108",
+      "chatId": 6,
+      "text": "see you",
+      "sender": true,
+      "time": "10:45 am"
+    },
+    {
+      "id": "109",
+      "chatId": 7,
+      "text": "happy birthday! god bless you beta",
+      "sender": false,
+      "time": "9:10 am"
+    },
+    {
+      "id": "110",
+      "chatId": 7,
+      "text": "thank you so much uncle 😊",
+      "sender": true,
+      "time": "9:17 am"
+    },
+    {
+      "id": "111",
+      "chatId": 7,
+      "text": "how are your studies going?",
+      "sender": false,
+      "time": "9:21 am"
+    },
+    {
+      "id": "112",
+      "chatId": 7,
+      "text": "going good uncle, placement preparation going on",
+      "sender": true,
+      "time": "9:31 am"
+    },
+    {
+      "id": "113",
+      "chatId": 7,
+      "text": "very good, work hard. which companies coming?",
+      "sender": false,
+      "time": "9:36 am"
+    },
+    {
+      "id": "114",
+      "chatId": 7,
+      "text": "tcs, infosys, zoho are coming next month",
+      "sender": true,
+      "time": "9:45 am"
+    },
+    {
+      "id": "115",
+      "chatId": 7,
+      "text": "great, prepare well. come home on sunday for lunch",
+      "sender": false,
+      "time": "9:54 am"
+    },
+    {
+      "id": "116",
+      "chatId": 7,
+      "text": "sure uncle, i will come with mom",
+      "sender": true,
+      "time": "9:59 am"
+    },
+    {
+      "id": "117",
+      "chatId": 7,
+      "text": "bring your mom also, aunty is waiting",
+      "sender": false,
+      "time": "10:07 am"
+    },
+    {
+      "id": "118",
+      "chatId": 7,
+      "text": "okay uncle, we will come by 12 pm",
+      "sender": true,
+      "time": "10:13 am"
+    },
+    {
+      "id": "119",
+      "chatId": 7,
+      "text": "okay beta, take care, study well",
+      "sender": false,
+      "time": "10:18 am"
+    },
+    {
+      "id": "120",
+      "chatId": 7,
+      "text": "thank you uncle",
+      "sender": true,
+      "time": "10:21 am"
+    },
+    {
+      "id": "121",
+      "chatId": 7,
+      "text": "god bless you",
+      "sender": false,
+      "time": "10:27 am"
+    },
+    {
+      "id": "122",
+      "chatId": 7,
+      "text": "thank you uncle 🙏",
+      "sender": true,
+      "time": "10:32 am"
+    },
+    {
+      "id": "123",
+      "chatId": 7,
+      "text": "see you on sunday",
+      "sender": false,
+      "time": "10:38 am"
+    },
+    {
+      "id": "124",
+      "chatId": 7,
+      "text": "yes uncle, see you",
+      "sender": true,
+      "time": "10:45 am"
+    },
+    {
+      "id": "125",
+      "chatId": 7,
+      "text": "okay",
+      "sender": false,
+      "time": "10:52 am"
+    },
+    {
+      "id": "126",
+      "chatId": 7,
+      "text": "bye uncle",
+      "sender": true,
+      "time": "10:57 am"
+    },
+    {
+      "id": "127",
+      "chatId": 8,
+      "text": "so when are we meeting? 😊",
+      "sender": false,
+      "time": "9:08 am"
+    },
+    {
+      "id": "128",
+      "chatId": 8,
+      "text": "weekend? saturday evening free?",
+      "sender": true,
+      "time": "9:14 am"
+    },
+    {
+      "id": "129",
+      "chatId": 8,
+      "text": "yeah free, shall we go to that new cafe in anna nagar?",
+      "sender": false,
+      "time": "9:19 am"
+    },
+    {
+      "id": "130",
+      "chatId": 8,
+      "text": "yes, i was also thinking same",
+      "sender": true,
+      "time": "9:23 am"
+    },
+    {
+      "id": "131",
+      "chatId": 8,
+      "text": "okay done, 5pm?",
+      "sender": false,
+      "time": "9:29 am"
+    },
+    {
+      "id": "132",
+      "chatId": 8,
+      "text": "perfect, see you there",
+      "sender": true,
+      "time": "9:39 am"
+    },
+    {
+      "id": "133",
+      "chatId": 8,
+      "text": "excited! long time we didn't meet",
+      "sender": false,
+      "time": "9:46 am"
+    },
+    {
+      "id": "134",
+      "chatId": 8,
+      "text": "yeah, so many things to talk",
+      "sender": true,
+      "time": "9:49 am"
+    },
+    {
+      "id": "135",
+      "chatId": 8,
+      "text": "yeah, i have so much to share",
+      "sender": false,
+      "time": "9:52 am"
+    },
+    {
+      "id": "136",
+      "chatId": 8,
+      "text": "same here",
+      "sender": true,
+      "time": "10:01 am"
+    },
+    {
+      "id": "137",
+      "chatId": 8,
+      "text": "don't forget to bring those photos",
+      "sender": false,
+      "time": "10:10 am"
+    },
+    {
+      "id": "138",
+      "chatId": 8,
+      "text": "yeah i will bring, printed",
+      "sender": true,
+      "time": "10:16 am"
+    },
+    {
+      "id": "139",
+      "chatId": 8,
+      "text": "okay, see you saturday",
+      "sender": false,
+      "time": "10:18 am"
+    },
+    {
+      "id": "140",
+      "chatId": 8,
+      "text": "see you, bye",
+      "sender": true,
+      "time": "10:24 am"
+    },
+    {
+      "id": "141",
+      "chatId": 8,
+      "text": "bye 😊",
+      "sender": false,
+      "time": "10:34 am"
+    },
+    {
+      "id": "142",
+      "chatId": 8,
+      "text": "bye",
+      "sender": true,
+      "time": "10:38 am"
+    },
+    {
+      "id": "143",
+      "chatId": 8,
+      "text": "reach home safely",
+      "sender": false,
+      "time": "10:41 am"
+    },
+    {
+      "id": "144",
+      "chatId": 8,
+      "text": "yeah sure",
+      "sender": true,
+      "time": "10:48 am"
+    },
+    {
+      "id": "145",
+      "chatId": 9,
+      "text": "hello, your recharge of rs. 299 was successful",
+      "sender": false,
+      "time": "9:04 am"
+    },
+    {
+      "id": "146",
+      "chatId": 9,
+      "text": "thank you, but internet is slow",
+      "sender": true,
+      "time": "9:14 am"
+    },
+    {
+      "id": "147",
+      "chatId": 9,
+      "text": "sorry for inconvenience, please restart your phone",
+      "sender": false,
+      "time": "9:22 am"
+    },
+    {
+      "id": "148",
+      "chatId": 9,
+      "text": "okay i tried, but still slow",
+      "sender": true,
+      "time": "9:24 am"
+    },
+    {
+      "id": "149",
+      "chatId": 9,
+      "text": "please check network settings, select 4g",
+      "sender": false,
+      "time": "9:32 am"
+    },
+    {
+      "id": "150",
+      "chatId": 9,
+      "text": "okay now working, speed is good",
+      "sender": true,
+      "time": "9:40 am"
+    },
+    {
+      "id": "151",
+      "chatId": 9,
+      "text": "great, thank you for contacting airtel",
+      "sender": false,
+      "time": "9:45 am"
+    },
+    {
+      "id": "152",
+      "chatId": 9,
+      "text": "thank you",
+      "sender": true,
+      "time": "9:54 am"
+    },
+    {
+      "id": "153",
+      "chatId": 9,
+      "text": "please rate our service from 1 to 5",
+      "sender": false,
+      "time": "9:57 am"
+    },
+    {
+      "id": "154",
+      "chatId": 9,
+      "text": "5 star, thank you",
+      "sender": true,
+      "time": "10:06 am"
+    },
+    {
+      "id": "155",
+      "chatId": 9,
+      "text": "thank you, have a nice day",
+      "sender": false,
+      "time": "10:13 am"
+    },
+    {
+      "id": "156",
+      "chatId": 9,
+      "text": "you too",
+      "sender": true,
+      "time": "10:16 am"
+    },
+    {
+      "id": "157",
+      "chatId": 9,
+      "text": "your ticket is closed",
+      "sender": false,
+      "time": "10:20 am"
+    },
+    {
+      "id": "158",
+      "chatId": 9,
+      "text": "okay",
+      "sender": true,
+      "time": "10:24 am"
+    },
+    {
+      "id": "159",
+      "chatId": 9,
+      "text": "thank you",
+      "sender": false,
+      "time": "10:30 am"
+    },
+    {
+      "id": "160",
+      "chatId": 9,
+      "text": "welcome",
+      "sender": true,
+      "time": "10:32 am"
+    },
+    {
+      "id": "161",
+      "chatId": 9,
+      "text": "bye",
+      "sender": false,
+      "time": "10:39 am"
+    },
+    {
+      "id": "162",
+      "chatId": 9,
+      "text": "bye",
+      "sender": true,
+      "time": "10:44 am"
+    },
+    {
+      "id": "163",
+      "chatId": 10,
+      "text": "gym tomorrow at 6 am, okay? 💪",
+      "sender": false,
+      "time": "9:03 am"
+    },
+    {
+      "id": "164",
+      "chatId": 10,
+      "text": "6 am is too early da 😭",
+      "sender": true,
+      "time": "9:07 am"
+    },
+    {
+      "id": "165",
+      "chatId": 10,
+      "text": "bro leg day tomorrow, don't skip",
+      "sender": false,
+      "time": "9:12 am"
+    },
+    {
+      "id": "166",
+      "chatId": 10,
+      "text": "okay okay will come, don't shout",
+      "sender": true,
+      "time": "9:20 am"
+    },
+    {
+      "id": "167",
+      "chatId": 10,
+      "text": "good boy 😂 bring pre-workout",
+      "sender": false,
+      "time": "9:28 am"
+    },
+    {
+      "id": "168",
+      "chatId": 10,
+      "text": "yeah i have myonutra",
+      "sender": true,
+      "time": "9:38 am"
+    },
+    {
+      "id": "169",
+      "chatId": 10,
+      "text": "also bring towel and water bottle",
+      "sender": false,
+      "time": "9:48 am"
+    },
+    {
+      "id": "170",
+      "chatId": 10,
+      "text": "okay noted",
+      "sender": true,
+      "time": "9:58 am"
+    },
+    {
+      "id": "171",
+      "chatId": 10,
+      "text": "yesterday you lifted good, chest was good",
+      "sender": false,
+      "time": "10:07 am"
+    },
+    {
+      "id": "172",
+      "chatId": 10,
+      "text": "thanks da, your support helped",
+      "sender": true,
+      "time": "10:11 am"
+    },
+    {
+      "id": "173",
+      "chatId": 10,
+      "text": "tomorrow we will do squats 100kg",
+      "sender": false,
+      "time": "10:14 am"
+    },
+    {
+      "id": "174",
+      "chatId": 10,
+      "text": "100kg? too much da",
+      "sender": true,
+      "time": "10:17 am"
+    },
+    {
+      "id": "175",
+      "chatId": 10,
+      "text": "you can do, i will support",
+      "sender": false,
+      "time": "10:19 am"
+    },
+    {
+      "id": "176",
+      "chatId": 10,
+      "text": "okay let's try",
+      "sender": true,
+      "time": "10:26 am"
+    },
+    {
+      "id": "177",
+      "chatId": 10,
+      "text": "see you tomorrow at 5:50 am sharp",
+      "sender": false,
+      "time": "10:33 am"
+    },
+    {
+      "id": "178",
+      "chatId": 10,
+      "text": "okay done, good night",
+      "sender": true,
+      "time": "10:36 am"
+    },
+    {
+      "id": "179",
+      "chatId": 10,
+      "text": "good night, sleep early",
+      "sender": false,
+      "time": "10:43 am"
+    },
+    {
+      "id": "180",
+      "chatId": 10,
+      "text": "okay bro",
+      "sender": true,
+      "time": "10:53 am"
+    },
+    {
+      "id": "181",
+      "chatId": 11,
+      "text": "good evening students",
+      "sender": false,
+      "time": "9:05 am"
+    },
+    {
+      "id": "182",
+      "chatId": 11,
+      "text": "i have shared the notes, please go through them",
+      "sender": false,
+      "time": "9:13 am"
+    },
+    {
+      "id": "183",
+      "chatId": 11,
+      "text": "good evening ma'am, thank you for sharing",
+      "sender": true,
+      "time": "9:19 am"
+    },
+    {
+      "id": "184",
+      "chatId": 11,
+      "text": "complete assignment by friday and submit in classroom",
+      "sender": false,
+      "time": "9:21 am"
+    },
+    {
+      "id": "185",
+      "chatId": 11,
+      "text": "yes ma'am, i will submit on friday morning",
+      "sender": true,
+      "time": "9:30 am"
+    },
+    {
+      "id": "186",
+      "chatId": 11,
+      "text": "also prepare for test on monday, syllabus is unit 2 and 3",
+      "sender": false,
+      "time": "9:40 am"
+    },
+    {
+      "id": "187",
+      "chatId": 11,
+      "text": "okay ma'am, noted, thank you",
+      "sender": true,
+      "time": "9:42 am"
+    },
+    {
+      "id": "188",
+      "chatId": 11,
+      "text": "if any doubt, ask in class tomorrow",
+      "sender": false,
+      "time": "9:49 am"
+    },
+    {
+      "id": "189",
+      "chatId": 11,
+      "text": "okay ma'am, i have doubt in 3rd topic",
+      "sender": true,
+      "time": "9:53 am"
+    },
+    {
+      "id": "190",
+      "chatId": 11,
+      "text": "okay, i will explain tomorrow in class",
+      "sender": false,
+      "time": "9:57 am"
+    },
+    {
+      "id": "191",
+      "chatId": 11,
+      "text": "thank you ma'am",
+      "sender": true,
+      "time": "10:04 am"
+    },
+    {
+      "id": "192",
+      "chatId": 11,
+      "text": "also inform other students to check notes",
+      "sender": false,
+      "time": "10:13 am"
+    },
+    {
+      "id": "193",
+      "chatId": 11,
+      "text": "yes ma'am, i will inform in group",
+      "sender": true,
+      "time": "10:23 am"
+    },
+    {
+      "id": "194",
+      "chatId": 11,
+      "text": "thank you",
+      "sender": false,
+      "time": "10:33 am"
+    },
+    {
+      "id": "195",
+      "chatId": 11,
+      "text": "welcome ma'am",
+      "sender": true,
+      "time": "10:38 am"
+    },
+    {
+      "id": "196",
+      "chatId": 11,
+      "text": "good night",
+      "sender": false,
+      "time": "10:42 am"
+    },
+    {
+      "id": "197",
+      "chatId": 11,
+      "text": "good night ma'am",
+      "sender": true,
+      "time": "10:48 am"
+    },
+    {
+      "id": "198",
+      "chatId": 11,
+      "text": "see you tomorrow",
+      "sender": false,
+      "time": "10:56 am"
+    },
+    {
+      "id": "199",
+      "chatId": 12,
+      "text": "nithya: shall we plan a trip? 🥺",
+      "sender": false,
+      "time": "9:07 am"
+    },
+    {
+      "id": "200",
+      "chatId": 12,
+      "text": "yes please, where? i am bored",
+      "sender": true,
+      "time": "9:09 am"
+    },
+    {
+      "id": "201",
+      "chatId": 12,
+      "text": "ananya: ooty? or kodaikanal?",
+      "sender": false,
+      "time": "9:11 am"
+    },
+    {
+      "id": "202",
+      "chatId": 12,
+      "text": "nithya: kodaikanal is better climate now",
+      "sender": false,
+      "time": "9:17 am"
+    },
+    {
+      "id": "203",
+      "chatId": 12,
+      "text": "okay kodaikanal, when? next month?",
+      "sender": true,
+      "time": "9:21 am"
+    },
+    {
+      "id": "204",
+      "chatId": 12,
+      "text": "ananya: yeah, first week of jan, leave also there",
+      "sender": false,
+      "time": "9:31 am"
+    },
+    {
+      "id": "205",
+      "chatId": 12,
+      "text": "done, i will check train tickets from chennai",
+      "sender": true,
+      "time": "9:39 am"
+    },
+    {
+      "id": "206",
+      "chatId": 12,
+      "text": "nithya: also check hotel, budget friendly",
+      "sender": false,
+      "time": "9:42 am"
+    },
+    {
+      "id": "207",
+      "chatId": 12,
+      "text": "okay i will check in goibibo",
+      "sender": true,
+      "time": "9:51 am"
+    },
+    {
+      "id": "208",
+      "chatId": 12,
+      "text": "ananya: excited 😍 long time we didn't go",
+      "sender": false,
+      "time": "9:59 am"
+    },
+    {
+      "id": "209",
+      "chatId": 12,
+      "text": "yeah, last trip was 6 months back",
+      "sender": true,
+      "time": "10:02 am"
+    },
+    {
+      "id": "210",
+      "chatId": 12,
+      "text": "nithya: yeah, we need break",
+      "sender": false,
+      "time": "10:09 am"
+    },
+    {
+      "id": "211",
+      "chatId": 12,
+      "text": "true, college stress too much",
+      "sender": true,
+      "time": "10:16 am"
+    },
+    {
+      "id": "212",
+      "chatId": 12,
+      "text": "ananya: let's plan dresses also 😂",
+      "sender": false,
+      "time": "10:23 am"
+    },
+    {
+      "id": "213",
+      "chatId": 12,
+      "text": "haha yes",
+      "sender": true,
+      "time": "10:33 am"
+    },
+    {
+      "id": "214",
+      "chatId": 12,
+      "text": "nithya: okay i will make list",
+      "sender": false,
+      "time": "10:42 am"
+    },
+    {
+      "id": "215",
+      "chatId": 12,
+      "text": "okay done",
+      "sender": true,
+      "time": "10:52 am"
+    },
+    {
+      "id": "216",
+      "chatId": 12,
+      "text": "ananya: bye guys, talk tomorrow",
+      "sender": false,
+      "time": "10:54 am"
+    },
+    {
+      "id": "217",
+      "chatId": 13,
+      "text": "good morning, your interview is scheduled for monday at 10 am",
+      "sender": false,
+      "time": "9:03 am"
+    },
+    {
+      "id": "218",
+      "chatId": 13,
+      "text": "good morning, thank you for informing. i will attend",
+      "sender": true,
+      "time": "9:11 am"
+    },
+    {
+      "id": "219",
+      "chatId": 13,
+      "text": "please carry resume, id proof and certificates, original and xerox",
+      "sender": false,
+      "time": "9:18 am"
+    },
+    {
+      "id": "220",
+      "chatId": 13,
+      "text": "sure, i will bring all documents",
+      "sender": true,
+      "time": "9:23 am"
+    },
+    {
+      "id": "221",
+      "chatId": 13,
+      "text": "interview will be at chennai office, tidel park, 2nd floor, room 201",
+      "sender": false,
+      "time": "9:33 am"
+    },
+    {
+      "id": "222",
+      "chatId": 13,
+      "text": "noted, thank you for sharing address",
+      "sender": true,
+      "time": "9:40 am"
+    },
+    {
+      "id": "223",
+      "chatId": 13,
+      "text": "reporting time is 9:30 am, please be on time",
+      "sender": false,
+      "time": "9:49 am"
+    },
+    {
+      "id": "224",
+      "chatId": 13,
+      "text": "okay, i will come by 9:15 am",
+      "sender": true,
+      "time": "9:55 am"
+    },
+    {
+      "id": "225",
+      "chatId": 13,
+      "text": "dress code is formal",
+      "sender": false,
+      "time": "10:01 am"
+    },
+    {
+      "id": "226",
+      "chatId": 13,
+      "text": "okay, i will wear formal",
+      "sender": true,
+      "time": "10:11 am"
+    },
+    {
+      "id": "227",
+      "chatId": 13,
+      "text": "interview has 2 rounds - technical and hr",
+      "sender": false,
+      "time": "10:16 am"
+    },
+    {
+      "id": "228",
+      "chatId": 13,
+      "text": "thank you for information, i will prepare",
+      "sender": true,
+      "time": "10:21 am"
+    },
+    {
+      "id": "229",
+      "chatId": 13,
+      "text": "all the best for your interview",
+      "sender": false,
+      "time": "10:28 am"
+    },
+    {
+      "id": "230",
+      "chatId": 13,
+      "text": "thank you so much",
+      "sender": true,
+      "time": "10:36 am"
+    },
+    {
+      "id": "231",
+      "chatId": 13,
+      "text": "see you on monday",
+      "sender": false,
+      "time": "10:38 am"
+    },
+    {
+      "id": "232",
+      "chatId": 13,
+      "text": "yes, see you on monday, thank you",
+      "sender": true,
+      "time": "10:48 am"
+    },
+    {
+      "id": "233",
+      "chatId": 13,
+      "text": "welcome",
+      "sender": false,
+      "time": "10:58 am"
+    },
+    {
+      "id": "234",
+      "chatId": 13,
+      "text": "thank you",
+      "sender": true,
+      "time": "11:02 am"
+    },
+    {
+      "id": "235",
+      "chatId": 14,
+      "text": "dude, did you finish the assignment? 😅",
+      "sender": false,
+      "time": "9:02 am"
+    },
+    {
+      "id": "236",
+      "chatId": 14,
+      "text": "not yet da, last page pending",
+      "sender": true,
+      "time": "9:07 am"
+    },
+    {
+      "id": "237",
+      "chatId": 14,
+      "text": "same here, prof will kill us tomorrow if not submit",
+      "sender": false,
+      "time": "9:16 am"
+    },
+    {
+      "id": "238",
+      "chatId": 14,
+      "text": "let's copy from google and submit 😂",
+      "sender": true,
+      "time": "9:26 am"
+    },
+    {
+      "id": "239",
+      "chatId": 14,
+      "text": "yeah, idea super, i already did",
+      "sender": false,
+      "time": "9:35 am"
+    },
+    {
+      "id": "240",
+      "chatId": 14,
+      "text": "send me pdf da",
+      "sender": true,
+      "time": "9:38 am"
+    },
+    {
+      "id": "241",
+      "chatId": 14,
+      "text": "okay i will send in 5 mins",
+      "sender": false,
+      "time": "9:48 am"
+    },
+    {
+      "id": "242",
+      "chatId": 14,
+      "text": "thanks da",
+      "sender": true,
+      "time": "9:50 am"
+    },
+    {
+      "id": "243",
+      "chatId": 14,
+      "text": "meet at library at 9 am tomorrow?",
+      "sender": false,
+      "time": "10:00 am"
+    },
+    {
+      "id": "244",
+      "chatId": 14,
+      "text": "okay done, bring notes also",
+      "sender": true,
+      "time": "10:03 am"
+    },
+    {
+      "id": "245",
+      "chatId": 14,
+      "text": "yeah i will bring dbms notes",
+      "sender": false,
+      "time": "10:08 am"
+    },
+    {
+      "id": "246",
+      "chatId": 14,
+      "text": "okay, also bring oops notes",
+      "sender": true,
+      "time": "10:18 am"
+    },
+    {
+      "id": "247",
+      "chatId": 14,
+      "text": "okay",
+      "sender": false,
+      "time": "10:28 am"
+    },
+    {
+      "id": "248",
+      "chatId": 14,
+      "text": "see you tomorrow",
+      "sender": true,
+      "time": "10:32 am"
+    },
+    {
+      "id": "249",
+      "chatId": 14,
+      "text": "yeah bye",
+      "sender": false,
+      "time": "10:34 am"
+    },
+    {
+      "id": "250",
+      "chatId": 14,
+      "text": "bye",
+      "sender": true,
+      "time": "10:43 am"
+    },
+    {
+      "id": "251",
+      "chatId": 14,
+      "text": "good night",
+      "sender": false,
+      "time": "10:53 am"
+    },
+    {
+      "id": "252",
+      "chatId": 14,
+      "text": "good night da",
+      "sender": true,
+      "time": "10:55 am"
+    },
+    {
+      "id": "253",
+      "chatId": 15,
+      "text": "hahaha that was so funny 😂",
+      "sender": false,
+      "time": "9:08 am"
+    },
+    {
+      "id": "254",
+      "chatId": 15,
+      "text": "i know right, that sir's reaction 🤣",
+      "sender": true,
+      "time": "9:12 am"
+    },
+    {
+      "id": "255",
+      "chatId": 15,
+      "text": "i can't forget that moment, full class laughed",
+      "sender": false,
+      "time": "9:19 am"
+    },
+    {
+      "id": "256",
+      "chatId": 15,
+      "text": "same, even hod laughed",
+      "sender": true,
+      "time": "9:22 am"
+    },
+    {
+      "id": "257",
+      "chatId": 15,
+      "text": "btw did you see that meme i sent?",
+      "sender": false,
+      "time": "9:25 am"
+    },
+    {
+      "id": "258",
+      "chatId": 15,
+      "text": "yeah i saw, so relatable to our lab",
+      "sender": true,
+      "time": "9:28 am"
+    },
+    {
+      "id": "259",
+      "chatId": 15,
+      "text": "that is exactly our lab life, no ac 😭",
+      "sender": false,
+      "time": "9:34 am"
+    },
+    {
+      "id": "260",
+      "chatId": 15,
+      "text": "yeah true, so hot",
+      "sender": true,
+      "time": "9:43 am"
+    },
+    {
+      "id": "261",
+      "chatId": 15,
+      "text": "okay bye, class starting, ma'am coming",
+      "sender": false,
+      "time": "9:48 am"
+    },
+    {
+      "id": "262",
+      "chatId": 15,
+      "text": "okay bye, talk later",
+      "sender": true,
+      "time": "9:50 am"
+    },
+    {
+      "id": "263",
+      "chatId": 15,
+      "text": "yeah, meet at canteen after class?",
+      "sender": false,
+      "time": "9:54 am"
+    },
+    {
+      "id": "264",
+      "chatId": 15,
+      "text": "okay 12:30?",
+      "sender": true,
+      "time": "10:00 am"
+    },
+    {
+      "id": "265",
+      "chatId": 15,
+      "text": "yeah done",
+      "sender": false,
+      "time": "10:09 am"
+    },
+    {
+      "id": "266",
+      "chatId": 15,
+      "text": "okay see you",
+      "sender": true,
+      "time": "10:19 am"
+    },
+    {
+      "id": "267",
+      "chatId": 15,
+      "text": "bye ❤️",
+      "sender": false,
+      "time": "10:23 am"
+    },
+    {
+      "id": "268",
+      "chatId": 15,
+      "text": "bye",
+      "sender": true,
+      "time": "10:27 am"
+    },
+    {
+      "id": "269",
+      "chatId": 15,
+      "text": "take care",
+      "sender": false,
+      "time": "10:34 am"
+    },
+    {
+      "id": "270",
+      "chatId": 15,
+      "text": "you too",
+      "sender": true,
+      "time": "10:40 am"
+    },
+    {
+      "id": "271",
+      "chatId": 16,
+      "text": "your package will arrive today by 6 pm",
+      "sender": false,
+      "time": "9:08 am"
+    },
+    {
+      "id": "272",
+      "chatId": 16,
+      "text": "okay thank you, please call before coming",
+      "sender": true,
+      "time": "9:16 am"
+    },
+    {
+      "id": "273",
+      "chatId": 16,
+      "text": "sure, delivery agent will call you at 5:30 pm",
+      "sender": false,
+      "time": "9:23 am"
+    },
+    {
+      "id": "274",
+      "chatId": 16,
+      "text": "thank you",
+      "sender": true,
+      "time": "9:26 am"
+    },
+    {
+      "id": "275",
+      "chatId": 16,
+      "text": "your package is out for delivery, agent is near",
+      "sender": false,
+      "time": "9:30 am"
+    },
+    {
+      "id": "276",
+      "chatId": 16,
+      "text": "okay i am at home",
+      "sender": true,
+      "time": "9:37 am"
+    },
+    {
+      "id": "277",
+      "chatId": 16,
+      "text": "delivery agent: sir, i am at gate",
+      "sender": false,
+      "time": "9:40 am"
+    },
+    {
+      "id": "278",
+      "chatId": 16,
+      "text": "yes coming",
+      "sender": true,
+      "time": "9:44 am"
+    },
+    {
+      "id": "279",
+      "chatId": 16,
+      "text": "delivered, please check and rate us",
+      "sender": false,
+      "time": "9:52 am"
+    },
+    {
+      "id": "280",
+      "chatId": 16,
+      "text": "received, thank you, rated 5 star",
+      "sender": true,
+      "time": "9:57 am"
+    },
+    {
+      "id": "281",
+      "chatId": 16,
+      "text": "thank you for shopping with amazon",
+      "sender": false,
+      "time": "10:06 am"
+    },
+    {
+      "id": "282",
+      "chatId": 16,
+      "text": "welcome",
+      "sender": true,
+      "time": "10:08 am"
+    },
+    {
+      "id": "283",
+      "chatId": 16,
+      "text": "have a nice day",
+      "sender": false,
+      "time": "10:17 am"
+    },
+    {
+      "id": "284",
+      "chatId": 16,
+      "text": "you too",
+      "sender": true,
+      "time": "10:24 am"
+    },
+    {
+      "id": "285",
+      "chatId": 16,
+      "text": "bye",
+      "sender": false,
+      "time": "10:32 am"
+    },
+    {
+      "id": "286",
+      "chatId": 16,
+      "text": "bye",
+      "sender": true,
+      "time": "10:40 am"
+    },
+    {
+      "id": "287",
+      "chatId": 16,
+      "text": "thank you",
+      "sender": false,
+      "time": "10:47 am"
+    },
+    {
+      "id": "288",
+      "chatId": 16,
+      "text": "okay",
+      "sender": true,
+      "time": "10:52 am"
+    },
+    {
+      "id": "289",
+      "chatId": 17,
+      "text": "can you review my pr when free?",
+      "sender": false,
+      "time": "9:04 am"
+    },
+    {
+      "id": "290",
+      "chatId": 17,
+      "text": "yeah sure, share link",
+      "sender": true,
+      "time": "9:09 am"
+    },
+    {
+      "id": "291",
+      "chatId": 17,
+      "text": "https://github.com/project/pr/42 - added login page",
+      "sender": false,
+      "time": "9:18 am"
+    },
+    {
+      "id": "292",
+      "chatId": 17,
+      "text": "okay i will check and comment in 10 mins",
+      "sender": true,
+      "time": "9:25 am"
+    },
+    {
+      "id": "293",
+      "chatId": 17,
+      "text": "thanks bro",
+      "sender": false,
+      "time": "9:34 am"
+    },
+    {
+      "id": "294",
+      "chatId": 17,
+      "text": "reviewed, check comments, need to fix css",
+      "sender": true,
+      "time": "9:43 am"
+    },
+    {
+      "id": "295",
+      "chatId": 17,
+      "text": "okay i fixed, check now",
+      "sender": false,
+      "time": "9:50 am"
+    },
+    {
+      "id": "296",
+      "chatId": 17,
+      "text": "great, approved, merge it",
+      "sender": true,
+      "time": "10:00 am"
+    },
+    {
+      "id": "297",
+      "chatId": 17,
+      "text": "thanks, also tomorrow meeting at 10 am?",
+      "sender": false,
+      "time": "10:04 am"
+    },
+    {
+      "id": "298",
+      "chatId": 17,
+      "text": "yeah, scrum meeting at 10",
+      "sender": true,
+      "time": "10:10 am"
+    },
+    {
+      "id": "299",
+      "chatId": 17,
+      "text": "okay i will join",
+      "sender": false,
+      "time": "10:16 am"
+    },
+    {
+      "id": "300",
+      "chatId": 17,
+      "text": "bring your updates",
+      "sender": true,
+      "time": "10:23 am"
+    },
+    {
+      "id": "301",
+      "chatId": 17,
+      "text": "yes i have completed dashboard",
+      "sender": false,
+      "time": "10:27 am"
+    },
+    {
+      "id": "302",
+      "chatId": 17,
+      "text": "super, see you tomorrow",
+      "sender": true,
+      "time": "10:34 am"
+    },
+    {
+      "id": "303",
+      "chatId": 17,
+      "text": "bye",
+      "sender": false,
+      "time": "10:40 am"
+    },
+    {
+      "id": "304",
+      "chatId": 17,
+      "text": "bye",
+      "sender": true,
+      "time": "10:50 am"
+    },
+    {
+      "id": "305",
+      "chatId": 17,
+      "text": "good night",
+      "sender": false,
+      "time": "10:57 am"
+    },
+    {
+      "id": "306",
+      "chatId": 17,
+      "text": "good night",
+      "sender": true,
+      "time": "11:03 am"
+    },
+    {
+      "id": "307",
+      "chatId": 18,
+      "text": "did you eat? call me when free",
+      "sender": false,
+      "time": "9:05 am"
+    },
+    {
+      "id": "308",
+      "chatId": 18,
+      "text": "yes ma i ate, just finished lunch",
+      "sender": true,
+      "time": "9:11 am"
+    },
+    {
+      "id": "309",
+      "chatId": 18,
+      "text": "what did you eat?",
+      "sender": false,
+      "time": "9:13 am"
+    },
+    {
+      "id": "310",
+      "chatId": 18,
+      "text": "rice and curd ma",
+      "sender": true,
+      "time": "9:17 am"
+    },
+    {
+      "id": "311",
+      "chatId": 18,
+      "text": "good, take rest da, don't use phone too much",
+      "sender": false,
+      "time": "9:23 am"
+    },
+    {
+      "id": "312",
+      "chatId": 18,
+      "text": "okay ma, i will call you evening ❤️",
+      "sender": true,
+      "time": "9:25 am"
+    },
+    {
+      "id": "313",
+      "chatId": 18,
+      "text": "okay dear, take care, drink water",
+      "sender": false,
+      "time": "9:30 am"
+    },
+    {
+      "id": "314",
+      "chatId": 18,
+      "text": "yes ma, you too take care",
+      "sender": true,
+      "time": "9:37 am"
+    },
+    {
+      "id": "315",
+      "chatId": 18,
+      "text": "did you go to temple today?",
+      "sender": false,
+      "time": "9:41 am"
+    },
+    {
+      "id": "316",
+      "chatId": 18,
+      "text": "yes ma, i went morning",
+      "sender": true,
+      "time": "9:49 am"
+    },
+    {
+      "id": "317",
+      "chatId": 18,
+      "text": "good boy, god bless you",
+      "sender": false,
+      "time": "9:55 am"
+    },
+    {
+      "id": "318",
+      "chatId": 18,
+      "text": "thank you ma",
+      "sender": true,
+      "time": "10:02 am"
+    },
+    {
+      "id": "319",
+      "chatId": 18,
+      "text": "come home this weekend?",
+      "sender": false,
+      "time": "10:10 am"
+    },
+    {
+      "id": "320",
+      "chatId": 18,
+      "text": "yes ma, i will come friday night",
+      "sender": true,
+      "time": "10:19 am"
+    },
+    {
+      "id": "321",
+      "chatId": 18,
+      "text": "okay dear, waiting",
+      "sender": false,
+      "time": "10:22 am"
+    },
+    {
+      "id": "322",
+      "chatId": 18,
+      "text": "love you ma ❤️",
+      "sender": true,
+      "time": "10:24 am"
+    },
+    {
+      "id": "323",
+      "chatId": 18,
+      "text": "love you too da ❤️",
+      "sender": false,
+      "time": "10:30 am"
+    },
+    {
+      "id": "324",
+      "chatId": 18,
+      "text": "bye ma",
+      "sender": true,
+      "time": "10:32 am"
+    },
+    {
+      "id": "325",
+      "chatId": 19,
+      "text": "yo, online tonight for valorant? 🎮",
+      "sender": false,
+      "time": "9:10 am"
+    },
+    {
+      "id": "326",
+      "chatId": 19,
+      "text": "yeah bro, 9pm?",
+      "sender": true,
+      "time": "9:17 am"
+    },
+    {
+      "id": "327",
+      "chatId": 19,
+      "text": "perfect, bring rohan also",
+      "sender": false,
+      "time": "9:21 am"
+    },
+    {
+      "id": "328",
+      "chatId": 19,
+      "text": "okay i will tell him",
+      "sender": true,
+      "time": "9:26 am"
+    },
+    {
+      "id": "329",
+      "chatId": 19,
+      "text": "let's win 3 matches today, rank push",
+      "sender": false,
+      "time": "9:33 am"
+    },
+    {
+      "id": "330",
+      "chatId": 19,
+      "text": "yes let's gooo 🔥 i am ready",
+      "sender": true,
+      "time": "9:42 am"
+    },
+    {
+      "id": "331",
+      "chatId": 19,
+      "text": "i will create lobby at 9, join fast",
+      "sender": false,
+      "time": "9:44 am"
+    },
+    {
+      "id": "332",
+      "chatId": 19,
+      "text": "okay i will join",
+      "sender": true,
+      "time": "9:53 am"
+    },
+    {
+      "id": "333",
+      "chatId": 19,
+      "text": "don't be late, we will start without you",
+      "sender": false,
+      "time": "10:03 am"
+    },
+    {
+      "id": "334",
+      "chatId": 19,
+      "text": "i won't, i will be online by 8:55",
+      "sender": true,
+      "time": "10:11 am"
+    },
+    {
+      "id": "335",
+      "chatId": 19,
+      "text": "bring new skin da",
+      "sender": false,
+      "time": "10:19 am"
+    },
+    {
+      "id": "336",
+      "chatId": 19,
+      "text": "yeah i bought phantom skin",
+      "sender": true,
+      "time": "10:27 am"
+    },
+    {
+      "id": "337",
+      "chatId": 19,
+      "text": "wow nice",
+      "sender": false,
+      "time": "10:34 am"
+    },
+    {
+      "id": "338",
+      "chatId": 19,
+      "text": "thanks bro",
+      "sender": true,
+      "time": "10:40 am"
+    },
+    {
+      "id": "339",
+      "chatId": 19,
+      "text": "okay see you at 9",
+      "sender": false,
+      "time": "10:49 am"
+    },
+    {
+      "id": "340",
+      "chatId": 19,
+      "text": "okay done",
+      "sender": true,
+      "time": "10:51 am"
+    },
+    {
+      "id": "341",
+      "chatId": 19,
+      "text": "bye",
+      "sender": false,
+      "time": "11:00 am"
+    },
+    {
+      "id": "342",
+      "chatId": 19,
+      "text": "bye, see you tonight",
+      "sender": true,
+      "time": "11:06 am"
+    },
+    {
+      "id": "343",
+      "chatId": 20,
+      "text": "good morning, your appointment is confirmed for friday at 10 am",
+      "sender": false,
+      "time": "9:07 am"
+    },
+    {
+      "id": "344",
+      "chatId": 20,
+      "text": "good morning ma'am, thank you for confirmation",
+      "sender": true,
+      "time": "9:16 am"
+    },
+    {
+      "id": "345",
+      "chatId": 20,
+      "text": "please bring previous reports and medicines list",
+      "sender": false,
+      "time": "9:18 am"
+    },
+    {
+      "id": "346",
+      "chatId": 20,
+      "text": "yes ma'am, i will bring them",
+      "sender": true,
+      "time": "9:27 am"
+    },
+    {
+      "id": "347",
+      "chatId": 20,
+      "text": "come by 9:45 am, token will be issued at reception",
+      "sender": false,
+      "time": "9:32 am"
+    },
+    {
+      "id": "348",
+      "chatId": 20,
+      "text": "okay ma'am, noted, i will come by 9:30",
+      "sender": true,
+      "time": "9:38 am"
+    },
+    {
+      "id": "349",
+      "chatId": 20,
+      "text": "also bring id proof",
+      "sender": false,
+      "time": "9:45 am"
+    },
+    {
+      "id": "350",
+      "chatId": 20,
+      "text": "yes ma'am, i will bring aadhar",
+      "sender": true,
+      "time": "9:50 am"
+    },
+    {
+      "id": "351",
+      "chatId": 20,
+      "text": "avoid eating before test, fasting required",
+      "sender": false,
+      "time": "9:59 am"
+    },
+    {
+      "id": "352",
+      "chatId": 20,
+      "text": "okay ma'am, i will come in fasting",
+      "sender": true,
+      "time": "10:05 am"
+    },
+    {
+      "id": "353",
+      "chatId": 20,
+      "text": "any questions?",
+      "sender": false,
+      "time": "10:11 am"
+    },
+    {
+      "id": "354",
+      "chatId": 20,
+      "text": "no ma'am, thank you",
+      "sender": true,
+      "time": "10:18 am"
+    },
+    {
+      "id": "355",
+      "chatId": 20,
+      "text": "see you on friday",
+      "sender": false,
+      "time": "10:23 am"
+    },
+    {
+      "id": "356",
+      "chatId": 20,
+      "text": "thank you ma'am, see you",
+      "sender": true,
+      "time": "10:29 am"
+    },
+    {
+      "id": "357",
+      "chatId": 20,
+      "text": "take care",
+      "sender": false,
+      "time": "10:32 am"
+    },
+    {
+      "id": "358",
+      "chatId": 20,
+      "text": "you too ma'am",
+      "sender": true,
+      "time": "10:39 am"
+    },
+    {
+      "id": "359",
+      "chatId": 20,
+      "text": "bye",
+      "sender": false,
+      "time": "10:48 am"
+    },
+    {
+      "id": "360",
+      "chatId": 20,
+      "text": "thank you",
+      "sender": true,
+      "time": "10:58 am"
+    },
+    {
+      "id": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
