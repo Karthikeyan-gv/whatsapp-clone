@@ -1,5 +1,5 @@
 import './App.css'
-import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom'
 import Calls from './components/Calls'
 import ChatWindow from './components/ChatWindow'
 import Chats from './components/Chats'
@@ -27,6 +27,7 @@ function App() {
       element: <LayoutWithSideBar />,
       errorElement: <ErrorPage/>,
       children: [
+        {index:true ,element:<Navigate to="/chats" replace/>},
         { path: "/chats", element: <><Chats /><DefaultCard /></> },
         { path: "/chats/:id", element: <><Chats /><ChatWindow /></> },
         { path: "/calls", element: <><CallHistory /><CallsDefaultCard /></> },
